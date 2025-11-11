@@ -1,1702 +1,450 @@
 Universidad Amazónica de Pando
-“La presevación: de la Amazoría es paste de la subsistencia de la vida, del progreso y desaollode la bella tirra Pandina”
+"La presevación: de la Amazoría es paste de la subsistencia de la vida, del progreso y desaollode la bella tirra Pandina"
+
 Cobija, 11 julio 2025
+
 Lic. Edson Velásquez Troncoso
 RESPONSABLE DEL CPEYFP - UAP
+
 Ref. INFORME FINAL PERIODO 1 GESTIÓN 2025
+
 De mi mayor consideración
-Tengo a bien dirigirme a su autoridad para desearle éxitos con las funciones que
-desempeña en beneficio de nuestra casa superior de estudio.
-Por la presente nota, me permito dirigirme a usted con el propósito de hacer entrega
-de mi informe final de trabajo de prácticas profesionales periodo 1/2025. Del Centro
-De Proyectos Especiales Y Formación Permanente de la Universidad Amazónica De
-Pando.
+
+Tengo a bien dirigirme a su autoridad para desearle éxitos con las funciones que desempeña en beneficio de nuestra casa superior de estudio.
+
+Por la presente nota, me permito dirigirme a usted con el propósito de hacer entrega de mi informe final de trabajo de prácticas profesionales periodo 1/2025. Del Centro De Proyectos Especiales Y Formación Permanente de la Universidad Amazónica De Pando.
+
 i i i
-ENTRO
-DE
-PROYECTOS
-ESPECIALES
-Sin
-otro
-motivo me
-despido.
-D
-EANENTE
-T “CIBINO |
+ENTRO DE PROYECTOS ESPECIALES
+Sin otro motivo me despido.
+
+D EANENTE
+T "CIBINO |
 Feche 44 JUL 2025
 HorasI:20 Firma
-Universidad
-Amazónica
-de
-Pahdo
+
+Universidad Amazónica de Pahdo
+
 Firma:
 Pedro Fabricio Melgar Vega
 Universitario
-Edificio
-Rectorado:
-Calle
-Bruno Racua
-lado Plaza Potosi
-A
-4
-T
-Telf:
-(591-3) 842 2135
--
-8422136
--
-842
-2193
--
-842 2134 Fax
-(591-3)
-842
-2411
+
+Edificio Rectorado: Calle Bruno Racua lado Plaza Potosi
+A 4 T
+Telf: (591-3) 842 2135 - 8422136 - 842 2193 - 842 2134 Fax (591-3) 842 2411
 una mueeva con vos
-Campus
-Universitario
-Av. Las PalmasTelf:
-(591-3) 842 3958 Fax (591-3) 842 2139
+Campus Universitario Av. Las PalmasTelf: (591-3) 842 3958 Fax (591-3) 842 2139
+
 UNIVERSIDAD AMAZÓNICA DE PANDO
 FACULTAD DE INGENIERÍA Y TECNOLOGÍA
 CARRERA DE INGENIERÍA DE SISTEMAS
 mcmxcin
-D) &
-"JA - BO
+D) & "JA - BO
+
 INFORME FINAL
-Institución: Centro de Proyectos
-Especiales y Formaciór
-Permanente
-Periodo — :1/2025
-Estudiante : Pedro Fabricio
-Melgar Vega
-R.U :32215
-Supervisor : Ing. Silvana Gutierrez
-Suzaño
-Docente :Ing. Manuel
-López Rengifo
+
+Institución: Centro de Proyectos Especiales y Formaciór Permanente
+Periodo: 1/2025
+Estudiante: Pedro Fabricio Melgar Vega
+R.U: 32215
+Supervisor: Ing. Silvana Gutierrez Suzaño
+Docente: Ing. Manuel López Rengifo
+
 COBIJA - PANDO - BOLIVIA
 2025
+
 INDICE
+
 Pág.
 i - cssmmoconosioomsissmsinss$vositsssnasssmsnsosomamssios SRS 1
-OBIETIVOS! DE]LA PRÁCTICA cs05655555555555553555331s5535535853358754555 de ? 2
+OBIETIVOS! DE]LA PRÁCTICA cs05655555555553555331s5535535853358754555 de ? 2
 'Qbjetivo General msmsssmuaimmmmammsmsinssrai s 2
 Objetivos Especificos
-CAPÍTULO I: ASPECTOS GENERALES ..
-1.1.
-Datos
-Generales
-de
-la
-Institución.......................—...00.eee
-e
-D
-DDÉ
-3
-1.2.
-Breve
-Reseña
-Histórica
-de
-la
-Institución
-...............-...—..
-...
-3
-13,
-ENdades
-del
-NSULUCIÓN
-aaa
-N
-i
-4
-1.4.
-Ubicación
-Estructural
-del
-Departamento
-o
-Área
-de
-Prácticas
-(Organigrama)
-1.5.
-Ejecución
-de
-las
-Prácticas
-Pre Profesionales.........................ee
-ee
-7
-1.6.
-Total
-de
-Horas
-Efectivas
-................ceomm0naneneconecenooecee
-OO
-NI
-Ie
-7
-CAPÍTULO
-II:
-PLAN
-DE
-ACTIVIDADES
-DE
-PRÁCTICAS
-PRE
-PROFESIONALES
-......................
-z
-2.1.
-Actividades
-del
-Departamento
-o
-Área
-donde
-realizó
-las
-Prácticas
-Pre
-Profesionales
-ann
-ua
-NNN
-ÓN
-SR
-e
-sesescommmm
-eo
-7
-2.2. Métodos, Técnicas e Instrumentos Utilizados
-2.3.
-Descripción Operativa
-de
-las
-Actividades Ejecutadas.......................e.e0e
-9
-2.4.
-Dificultades
-Durante
-el
-Período
-de Práctica
-..................=em..e2eem0000
-000
-13
-2.5.
-Logros Alcanzados Durante
-el
-Período
-de
-Práctica...................c...c.0es0eee
-e
-14
-CAPÍTULO
-IIl:
-APORTES DEL
-PRACTICANTE
-.............r.enmmnecccceneenennnn
-DD
-17
-3.1. En el Aspecto Cognoscitivo (Conocimientos)..........................000.0 .. 173.2.
-En
-el
-Aspecto
-Procedimental
-(Mejora
-de
-Procesos)...........................0esmeen....
-T73.3.
-En
-el
-Aspecto
-Actitudinal.....................e..i0enene
-e
-D
-DD
-D
-18
-CONCLUSIONES
-70770anco
-en
-ae
-aO
-19
-RESUMEN
-El presente informe detalla las actividades desarrolladas durante la Práctica Profesional de
-Grado en la Unidad de Proyectos Especiales y Formación Permanente (UPEFP) de la
-Universidad Amazónica de Pando, con una duración de 260 horas efectivas. El objetivo
-principal consistió en automatizar los procesos administrativos mediante la
-implementación de un prototipo de sistema de información para la gestión académica de
-los cursos de inglés para niños.
-Durante el período de práctica se desarrolló un sistema prototipo utilizando tecnologías
-como AppSheet, integración con Gemini IA e IAStudio, que permite digitalizar los procesos
-de registro, inscripción y gestión de calificaciones. Adicionalmente, se brindó apoyo técnico
-en actividades de marketing digital, actualización de plataformas web y creación de
-contenido audiovisual para las redes sociales institucionales.
-Los resultados obtenidos demuestran una mejora significativa en la eficiencia de los
-procesos administrativos, reduciendo el uso de recursos físicos y optimizando los tiempos
-de búsqueda y generación de reportes académicos. El prototipo desarrollado constituye
-una base sólida para la digitalización completa de los procesos de la unidad.
-INTRODUCCIÓN
-La transformación digital en las instituciones educativas se ha convertido en una necesidad
-imperante para mejorar la eficiencia operativa y la calidad de los servicios académicos. En
-este contexto, la Unidad de Proyectos Especiales y Formación Permanente de la
-Universidad Amazónica de Pando enfrentaba desafíos significativos en la gestión
-administrativa de sus programas educativos, particularmente en el manejo de información
-académica de los cursos de inglés para niños.
-La práctica profesional desarrollada se enmarcó en la necesidad de modernizar los procesos
-administrativos que tradicionalmente se realizaban de forma manual, generando
-ineficiencias en el uso de recursos y limitaciones en el acceso a la información. La
-implementación de soluciones tecnológicas emergió como una estrategia fundamental
-para optimizar estos procesos y mejorar la calidad del servicio educativo.
-La práctica profesional desarrollada se enmarcó en la necesidad de modernizarlos procesos
-administrativos que tradicionalmente se realizaban de forma manual en el CPEyFP,
-generando ineficiencias en el uso de recursos y limitaciones en el acceso a la información.
-Como institución que inicia sus actividades académicas en 2016 en reemplazo de la Unidad
-de Programas Especiales, el CPEyFP requería implementar soluciones tecnológicas para
-optimizar la gestión de sus programas académicos, especialmente en el área de la Escuela
-Técnica que administra diversos cursos de idiomas y capacitación técnica.
-El proyecto se centró en el desarrollo de un sistema de información que permitiera
-automatizar los procesos de registro, inscripción y gestión académica, utilizando
-tecnologías modernas como AppSheet para el desarrollo de aplicaciones, integración con
-Gemini lA para funcionalidades inteligentes, e IAStudio para el procesamiento avanzado de
-datos. Esta implementación no solo buscó resolver problemas operativos inmediatos, sino
-también establecer las bases para una gestión académica más eficiente y orientada hacia
-la digitalización institucional, respondiendo a la finalidad del CPEyFP de brindar servicios de
-formación permanente y técnica que respondan a las necesidades locales.
-OBJETIVOS DE LA PRÁCTICA
-Objetivo General
-Automatizar los procesos administrativos para mejorar las estrategias de captación de
-estudiantes en la Unidad de Proyectos Especiales y Formación Permanente mediante la
-implementación de un prototipo de sistema de información.
-Objetivos Específicos
-1. Desarrollar un prototipo de sistema de información para la automatización de los
-procesos de registro, inscripción y gestión académica de los cursos de inglés para
-niños.
-2. Implementar estrategias de marketing digital para aumentar la visibilidad de los
-programas ofrecidos por la unidad a través de la gestión de plataformas digitales y
-redes sociales.
-3. Integrar funcionalidades de inteligencia artificial utilizando Gemini IA para mejorar
-la eficiencia en el procesamiento de información académica.
+
 CAPÍTULO I: ASPECTOS GENERALES
+
+1.1. Datos Generales de la Institución..........................00.eee e D DDÉ 3
+1.2. Breve Reseña Histórica de la Institución ...............-...—.. ... 3
+13, ENdades del NSULUCIÓN aaa N i 4
+1.4. Ubicación Estructural del Departamento o Área de Prácticas (Organigrama)
+1.5. Ejecución de las Prácticas Pre Profesionales..........................ee ee 7
+1.6. Total de Horas Efectivas ................ceomm0naneneconecenooecee OO NI Ie 7
+
+CAPÍTULO II: PLAN DE ACTIVIDADES DE PRÁCTICAS PRE PROFESIONALES ...................... z
+
+2.1. Actividades del Departamento o Área donde realizó las Prácticas Pre Profesionales ann ua NNN ÓN SR e sesescommmm eo 7
+2.2. Métodos, Técnicas e Instrumentos Utilizados
+2.3. Descripción Operativa de las Actividades Ejecutadas.......................e.e0e 9
+2.4. Dificultades Durante el Período de Práctica ..................=em..e2eem0000 000 13
+2.5. Logros Alcanzados Durante el Período de Práctica...................c...c.0es0eee e 14
+
+CAPÍTULO IIl: APORTES DEL PRACTICANTE .............r.enmmnecccceneenennnn DD 17
+
+3.1. En el Aspecto Cognoscitivo (Conocimientos)..........................000.0 .. 17
+3.2. En el Aspecto Procedimental (Mejora de Procesos)...........................0esmeen.... T7
+3.3. En el Aspecto Actitudinal.....................e..i0enene e D DD D 18
+
+CONCLUSIONES 70770anco en ae aO 19
+
+RESUMEN
+
+El presente informe detalla las actividades desarrolladas durante la Práctica Profesional de Grado en la Unidad de Proyectos Especiales y Formación Permanente (UPEFP) de la Universidad Amazónica de Pando, con una duración de 260 horas efectivas. El objetivo principal consistió en automatizar los procesos administrativos mediante la implementación de un prototipo de sistema de información para la gestión académica de los cursos de inglés para niños.
+
+Durante el período de práctica se desarrolló un sistema prototipo utilizando tecnologías como AppSheet, integración con Gemini IA e IAStudio, que permite digitalizar los procesos de registro, inscripción y gestión de calificaciones. Adicionalmente, se brindó apoyo técnico en actividades de marketing digital, actualización de plataformas web y creación de contenido audiovisual para las redes sociales institucionales.
+
+Los resultados obtenidos demuestran una mejora significativa en la eficiencia de los procesos administrativos, reduciendo el uso de recursos físicos y optimizando los tiempos de búsqueda y generación de reportes académicos. El prototipo desarrollado constituye una base sólida para la digitalización completa de los procesos de la unidad.
+
+INTRODUCCIÓN
+
+La transformación digital en las instituciones educativas se ha convertido en una necesidad imperante para mejorar la eficiencia operativa y la calidad de los servicios académicos. En este contexto, la Unidad de Proyectos Especiales y Formación Permanente de la Universidad Amazónica de Pando enfrentaba desafíos significativos en la gestión administrativa de sus programas educativos, particularmente en el manejo de información académica de los cursos de inglés para niños.
+
+La práctica profesional desarrollada se enmarcó en la necesidad de modernizar los procesos administrativos que tradicionalmente se realizaban de forma manual, generando ineficiencias en el uso de recursos y limitaciones en el acceso a la información. La implementación de soluciones tecnológicas emergió como una estrategia fundamental para optimizar estos procesos y mejorar la calidad del servicio educativo.
+
+La práctica profesional desarrollada se enmarcó en la necesidad de modernizarlos procesos administrativos que tradicionalmente se realizaban de forma manual en el CPEyFP, generando ineficiencias en el uso de recursos y limitaciones en el acceso a la información. Como institución que inicia sus actividades académicas en 2016 en reemplazo de la Unidad de Programas Especiales, el CPEyFP requería implementar soluciones tecnológicas para optimizar la gestión de sus programas académicos, especialmente en el área de la Escuela Técnica que administra diversos cursos de idiomas y capacitación técnica.
+
+El proyecto se centró en el desarrollo de un sistema de información que permitiera automatizar los procesos de registro, inscripción y gestión académica, utilizando tecnologías modernas como AppSheet para el desarrollo de aplicaciones, integración con Gemini lA para funcionalidades inteligentes, e IAStudio para el procesamiento avanzado de datos. Esta implementación no solo buscó resolver problemas operativos inmediatos, sino también establecer las bases para una gestión académica más eficiente y orientada hacia la digitalización institucional, respondiendo a la finalidad del CPEyFP de brindar servicios de formación permanente y técnica que respondan a las necesidades locales.
+
+OBJETIVOS DE LA PRÁCTICA
+
+Objetivo General
+
+Automatizar los procesos administrativos para mejorar las estrategias de captación de estudiantes en la Unidad de Proyectos Especiales y Formación Permanente mediante la implementación de un prototipo de sistema de información.
+
+Objetivos Específicos
+
+1. Desarrollar un prototipo de sistema de información para la automatización de los procesos de registro, inscripción y gestión académica de los cursos de inglés para niños.
+
+2. Implementar estrategias de marketing digital para aumentar la visibilidad de los programas ofrecidos por la unidad a través de la gestión de plataformas digitales y redes sociales.
+
+3. Integrar funcionalidades de inteligencia artificial utilizando Gemini IA para mejorar la eficiencia en el procesamiento de información académica.
+
+CAPÍTULO I: ASPECTOS GENERALES
+
 1.1. Datos Generales de la Institución
+
 Razón Social: Universidad Amazónica de Pando
 Unidad de Práctica: Unidad de Proyectos Especiales y Formación Permanente (UPEFP)
 Rubro: Educación Superior
 Ubicación: Cobija, Departamento de Pando, Bolivia
 Dependencia: Dirección Académica de la Universidad Amazónica de Pando
+
 1.2. Breve Reseña Histórica de la Institución
-La Universidad Amazónica de Pando constituye la principal institución de educación
-superior del departamento de Pando, orientada a formar profesionales competentes que
-contribuyan al desarrollo regional amazónico.
-El
-Centro
-de
-Proyectos
-Especiales
-y
-Formación
-Permanente
-(CPEyFP)
-inicia
-sus
-actividades
-académicas
-en
-la
-gestión 2016,
-dando cumplimiento
-al
-modelo académico
-vigente
-de
-la
-Universidad
-Amazónica
-de
-Pando,
-además
-en
-reemplazo
-de
-la
-Unidad
-de
-Programas
-Especiales.
-Su
-creación
-responde
-al
-objetivo
-principal
-de
-establecer
-cursos
-de
-formación
-técnica
-además
-de
-capacitación
-permanente
-dentro
-de
-la
-superior
-casa
-de
-estudios,
-dirigidos
-a
-la
-comunidad
-universitaria,
-así
-también,
-a la
-población
-en
-general,
-además
-de
-buscar
-convenios
-y
-alianzas
-estratégicas
-con
-instituciones públicas
-y
-privadas
-en
-cooperación específica al centro.
-El
-CPEyFP
-funciona
-como
-una
-Unidad
-de
-la
-Dirección
-Académica dependiente
-del
-Vice-
-Rectorado, desarrollando
-y
-ejecutando
-tres
-proyectos
-fundamentales:
-1)
-Sub-Unidad
-de
-Admisión
-y
-Permanencia
-Estudiantil
-(Gabinete Psicopedagógico),
-2)
-Subunidad
-de
-la
-Escuela Técnica y 3) Subunidad Programa Especial de Titulación (PET).
-La
-finalidad
-del
-CPEyFP
-es
-brindar
-servicios
-a
-partir de
-proyectos
-de
-formación
-permanente
-y
-técnica
-respondiendo
-a
-las
-necesidades
-locales,
-además
-de
-favorecer
-el
-mejoramiento
-académico,
-para
-la
-mejora
-de
-la
-calidad
-de vida de
-la
-comunidad
-universitaria
-y
-población
-en general.
+
+La Universidad Amazónica de Pando constituye la principal institución de educación superior del departamento de Pando, orientada a formar profesionales competentes que contribuyan al desarrollo regional amazónico.
+
+El Centro de Proyectos Especiales y Formación Permanente (CPEyFP) inicia sus actividades académicas en la gestión 2016, dando cumplimiento al modelo académico vigente de la Universidad Amazónica de Pando, además en reemplazo de la Unidad de Programas Especiales. Su creación responde al objetivo principal de establecer cursos de formación técnica además de capacitación permanente dentro de la superior casa de estudios, dirigidos a la comunidad universitaria, así también, a la población en general, además de buscar convenios y alianzas estratégicas con instituciones públicas y privadas en cooperación específica al centro.
+
+El CPEyFP funciona como una Unidad de la Dirección Académica dependiente del Vice-Rectorado, desarrollando y ejecutando tres proyectos fundamentales: 1) Sub-Unidad de Admisión y Permanencia Estudiantil (Gabinete Psicopedagógico), 2) Subunidad de la Escuela Técnica y 3) Subunidad Programa Especial de Titulación (PET).
+
+La finalidad del CPEyFP es brindar servicios a partir de proyectos de formación permanente y técnica respondiendo a las necesidades locales, además de favorecer el mejoramiento académico, para la mejora de la calidad de vida de la comunidad universitaria y población en general.
+
 llustración 1. Logo del CPEyFP
 Fuente: Documentos de la historia del CPEyFP
+
 1.3. Actividades de la Institución
-La Unidad de Proyectos Especiales y Formación Permanente administra cuatro programas
-principales, sustentados en pilares fundamentales que guían su accionar:
+
+La Unidad de Proyectos Especiales y Formación Permanente administra cuatro programas principales, sustentados en pilares fundamentales que guían su accionar:
+
 1.3.1. Pilares Fundamentales del CPEyFP:
+
 * Ejecutar el proyecto de Articulación Educación Secundaria y la UAP
-* Escuela Técnica: Implementar Cursos de Formación Continua y Programas de
-Formación Técnica
-* Promover e innovar el Programa de Admisión y Permanencia Estudiantil en la UAP
-a través del Gabinete Psicopedagógico
-* PET: Fortalecer e Implementar el Programa Especial de Titulación en el área Urbana
-y Rural
+* Escuela Técnica: Implementar Cursos de Formación Continua y Programas de Formación Técnica
+* Promover e innovar el Programa de Admisión y Permanencia Estudiantil en la UAP a través del Gabinete Psicopedagógico
+* PET: Fortalecer e Implementar el Programa Especial de Titulación en el área Urbana y Rural
 * Promocionar y socializar el trabajo que desarrolla la UPEFP
+
 1.3.2. Programas Específicos:
-1. Programa Especial de Titulación (PET): Dirigido a antiguos egresados universitarios que
-requieren completar sus procesos de titulación. Según datos de la Dirección de Información
-Académica (2009-2015), se registraron 1,788 estudiantes que se programaron en
-Modalidad de Graduación y no culminaron sus estudios. El programa fue aprobado
-mediante Resolución del Honorable Consejo Universitario N* 098/2016, que homologa la
-Resolución de Consejo Académico Universitario N*007/2016.
-2. Gabinete Psicopedagógico: Ofrece cursos preuniversitarios con orientación vocacional
-para futuros bachilleres, proporcionando herramientas académicas y psicopedagógicas
-que facilitan la transición hacia la educación superior y contribuyen a la permanencia
-estudiantil.
-3. Licenciatura en Secretariado: Programa académico especializado que forma
-profesionales en el área administrativa y secretarial.
-4. Escuela Técnica: Inicia su funcionamiento en 2016, continuando las actividades de la
-anterior Unidad de Programas Especiales (UPE). Ofrece formación académica en idioma
-inglés a nivel técnico medio y superior, capacitación en inglés para estudiantes de nivel
-primario y secundario con sistema modular, curso de lengua española para estudiantes
-brasileños, curso de lengua originaria Kabineña, y desde 2017 implementa cursos de
-computación básica, edición de audio y video, diseño gráfico, mantenimiento y reparación
-de computadoras, robótica con Arduino, y ofimática.
+
+1. Programa Especial de Titulación (PET): Dirigido a antiguos egresados universitarios que requieren completar sus procesos de titulación. Según datos de la Dirección de Información Académica (2009-2015), se registraron 1,788 estudiantes que se programaron en Modalidad de Graduación y no culminaron sus estudios. El programa fue aprobado mediante Resolución del Honorable Consejo Universitario N* 098/2016, que homologa la Resolución de Consejo Académico Universitario N*007/2016.
+
+2. Gabinete Psicopedagógico: Ofrece cursos preuniversitarios con orientación vocacional para futuros bachilleres, proporcionando herramientas académicas y psicopedagógicas que facilitan la transición hacia la educación superior y contribuyen a la permanencia estudiantil.
+
+3. Licenciatura en Secretariado: Programa académico especializado que forma profesionales en el área administrativa y secretarial.
+
+4. Escuela Técnica: Inicia su funcionamiento en 2016, continuando las actividades de la anterior Unidad de Programas Especiales (UPE). Ofrece formación académica en idioma inglés a nivel técnico medio y superior, capacitación en inglés para estudiantes de nivel primario y secundario con sistema modular, curso de lengua española para estudiantes brasileños, curso de lengua originaria Kabineña, y desde 2017 implementa cursos de computación básica, edición de audio y video, diseño gráfico, mantenimiento y reparación de computadoras, robótica con Arduino, y ofimática.
+
 1.4. Ubicación Estructural del Departamento o Área de Prácticas (Organigrama)
-Según la documentación oficial del CPEyFP, la estructura organizacional de la Unidad de
-Proyectos Especiales y Formación Permanente se establece de la siguiente manera:
+
+Según la documentación oficial del CPEyFP, la estructura organizacional de la Unidad de Proyectos Especiales y Formación Permanente se establece de la siguiente manera:
+
 Estructura Jerárquica:
-ra
-la laIlustración 2. Organigrama del CPEyFP
+
+ra la la
+Ilustración 2. Organigrama del CPEyFP
 Fuente: Documentos de la historia del CPEyFP
+
 Dependencias Operativas:
-* — Auxiliar de Procesos Académicos Administrativos
-« Auxiliar Administrativo
+
+* Auxiliar de Procesos Académicos Administrativos
+* Auxiliar Administrativo
 * Técnico Diseñador Gráfico
-La práctica profesional se desarrolló principalmente bajo la supervisión de la responsable
-de la Escuela Técnica, Ing. Silvana Gutiérrez Suzaño, quien coordina las actividades
-académicas y administrativas de los programas de idiomas, cursos técnicos y de
-capacitación continua.
+
+La práctica profesional se desarrolló principalmente bajo la supervisión de la responsable de la Escuela Técnica, Ing. Silvana Gutiérrez Suzaño, quien coordina las actividades académicas y administrativas de los programas de idiomas, cursos técnicos y de capacitación continua.
+
 1.5. Ejecución de las Prácticas Pre Profesionales
+
 1.5.1. Inicio
-Las actividades de práctica profesional comenzaron el 24 de marzo de 2025, con la
-elaboración del análisis de requerimientos funcionales y no funcionales del sistema.
+
+Las actividades de práctica profesional comenzaron el 24 de marzo de 2025, con la elaboración del análisis de requerimientos funcionales y no funcionales del sistema.
+
 1.5.2. Finalización
-Las prácticas concluyeron el 09 de julio de 2025, con la presentación y socialización del
-prototipo desarrollado al personal administrativo y capacitadores de la unidad.
+
+Las prácticas concluyeron el 09 de julio de 2025, con la presentación y socialización del prototipo desarrollado al personal administrativo y capacitadores de la unidad.
+
 1.6. Total de Horas Efectivas
+
 260 horas distribuidas a lo largo de 16 semanas de trabajo continuo.
+
 CAPÍTULO II: PLAN DE ACTIVIDADES DE PRÁCTICAS PRE PROFESIONALES
-2.1.
-Actividades
-del
-Departamento
-o
-Área
-donde
-realizó
-las
-Prácticas
-Pre
-Profesionales
-Durante
-el
-período
-de
-prácticas
-se
-desarrollaron
-las
-siguientes
-actividades
-principales:
-2.1.1.
-Actividad
-1:
-Análisis
-y
-Diseño
-del
-Sistema
+
+2.1. Actividades del Departamento o Área donde realizó las Prácticas Pre Profesionales
+
+Durante el período de prácticas se desarrollaron las siguientes actividades principales:
+
+2.1.1. Actividad 1: Análisis y Diseño del Sistema
+
 * Elaboración del análisis de requerimientos funcionales y no funcionales
-* - Recolección de información sobre procesos de registro, matriculación y gestión de
-calificaciones
+* Recolección de información sobre procesos de registro, matriculación y gestión de calificaciones
 * Diseño de la arquitectura del sistema y definición de entidades de base de datos
-* — Configuración del entorno de trabajo en la plataforma AppSheet
+* Configuración del entorno de trabajo en la plataforma AppSheet
+
 2.1.2. Actividad 2: Desarrollo del Prototipo de Sistema
-*
-—
-Desarrollo
-de
-módulos
-de registro de
-estudiantes,
-capacitadores
-y
-cursos
-*
-Implementación
-de
-funcionalidades
-para
-la
-gestión
-de
-inscripciones
-*
--
-Creación
-de
-interfaces
-de
-usuario
-intuitivas
-y
-funcionales
-*
-—
-Integración
-de
-funcionalidades
-de inteligencia
-artificial
-con
-Gemini
-IA
-* — Desarrollo de API para conectar el prototipo con servicios de IA
+
+* Desarrollo de módulos de registro de estudiantes, capacitadores y cursos
+* Implementación de funcionalidades para la gestión de inscripciones
+* Creación de interfaces de usuario intuitivas y funcionales
+* Integración de funcionalidades de inteligencia artificial con Gemini IA
+* Desarrollo de API para conectar el prototipo con servicios de IA
+
 2.1.3. Actividad 3: Pruebas y Validación del Sistema
-« Ejecución de pruebas funcionales en todos los módulos desarrollados
+
+* Ejecución de pruebas funcionales en todos los módulos desarrollados
 * Corrección de errores detectados durante las pruebas
 * Validacion de la integridad de datos almacenados
 * Pruebas de integración con servicios de inteligencia artificial
+
 2.1.4. Actividad 4: Apoyo Técnico Administrativo
-« Asistencia en procesos administrativos de la unidad
+
+* Asistencia en procesos administrativos de la unidad
 * Colaboración en la mudanza de oficinas y organización de espacios
-* — Revisión de equipos informáticos del aula C2
+* Revisión de equipos informáticos del aula C2
 * Verificación y registro de pagos de estudiantes
+
 2.1.5. Actividad 5: Gestión de Marketing Digital
-* - Actualización y desarrollo de contenido para la página web institucional
-* - Creación de material audiovisual para redes sociales
+
+* Actualización y desarrollo de contenido para la página web institucional
+* Creación de material audiovisual para redes sociales
 * Diseño de flyers promocionales para cursos y actividades
 * Administración de la página de Facebook de la unidad
+
 2.2. Métodos, Técnicas e Instrumentos Utilizados
+
 2.2.1. Metodologías de Desarrollo:
-» Metodología Agil: Para el desarrollo iterativo del prototipo
+
+* Metodología Agil: Para el desarrollo iterativo del prototipo
 * Análisis de Procesos: Para identificar y documentar flujos de trabajo existentes
 * Prototipado Rápido: Para validación temprana de funcionalidades
+
 2.2.2. Tecnologías Implementadas:
+
 * AppSheet: Plataforma de desarrollo de aplicaciones de bajo código
 * Gemini lA: Integración de inteligencia artificial para procesamiento de datos
 * lAStudio: Herramienta para desarrollo de funcionalidades avanzadas de IA
 * Google Sheets: Base de datos para almacenamiento de información
 * APIsREST: Para integración entre sistemas
+
 2.2.3. Herramientas de Diseño y Marketing:
+
 * Software de Diseño Gráfico: Para creación de material promocional
-* — Plataformas Web: HTML, CSS, JavaScript, Vue Js, SpringBoot para desarrollo web
+* Plataformas Web: HTML, CSS, JavaScript, Vue Js, SpringBoot para desarrollo web
 * Redes Sociales: Facebook para gestión de marketing digital
-2.3.
-Descripción
-Operativa
-de
-las
-Actividades Ejecutadas
-2.3.1.
-Primer
-Parcial
-(Marzo
--
-Abril
-2025):
-Durante
-la
-etapa
-inicial
-de
-la
-práctica
-profesional,
-se
-ejecutó
-un
-análisis
-exhaustivo
-y
-sistematico
-de
-los
-procesos administrativos
-existentes
-en
-la
-Unidad
-de
-Proyectos
-Especiales
-y
-Formación Permanente.
-Esta
-fase
-comprendió
-múltiples
-actividades
-interconectadas
-que
-sentaron las bases para el desarrollo posterior del sistema.
-Se realizaron las siguientes actividades:Análisis
-de
-Requerimientos
-Funcionales
-y
-No
-Funcionales:
-El
-proceso
-de
-análisis
-comenzó
-con
-la
-observación
-directa
-de
-los
-procedimientos manuales
-utilizados para
-el
-registro
-de
-estudiantes,
-inscripciones
-a
-cursos
-y
-gestión
-de
-calificaciones.
-Se
-identificó
-que
-estos
-procesos
-consumían
-aproximadamente
-30
-minutos
-por
-estudiante
-debido
-a
-la
-búsqueda
-manual
-de
-documentos,
-verificación
-de
-requisitos
-y
-transcripción
-de
-datos
-en
-formularios
-físicos.
-Mediante
-entrevistas
-estructuradas
-con
-el
-personal
-administrativo
-y
-la
-supervisora
-Ing.
-Silvana
-Gutiérrez Suzaño,
-se
-documentaron
-15
-requerimientos
-funcionales
-principales,
-incluyendo
-la
-necesidad
-de
-automatizar
-el
-registro estudiantil,
-gestionar
-inscripciones
-por
-módulos, generar
-reportes
-automáticos
-y
-mantener
-un
-historial
-académico
-digitalizado.
-Los
-requerimientos
-no
-funcionales
-identificados incluyeron
-la
-necesidad
-de un
-sistema
-intuitivo
-para
-usuarios
-no
-técnicos,
-capacidad
-de
-funcionamiento
-en
-dispositivos móviles,
-tiempos
-de
-respuesta
-menores
-a
-5
-segundos
-y
-compatibilidad
-con
-herramientas
-de
-Google
-Workspace ya utilizadas por la institución.
-Diseño
-de
-Arquitectura
-del
-Sistema:
-Se
-estableció una arquitectura
-híbrida que
-combina
-AppSheet como plataforma
-de
-desarrollo
-de
-aplicaciones
-de bajo
-código con
-Google Sheets
-como
-base
-de
-datos relacional. Esta
-decisión
-se
-fundamentó
-en
-la
-familiaridad
-del
-personal
-con herramientas
-de
-Google
-y la
-necesidad
-de
-implementar una solución que
-no requiriera
-infraestructura compleja. Se diseñó un modelo entidad-relación que incluye cinco
-entidades principales: Estudiantes, Capacitadores, Módulos, Inscripciones y Calificaciones,
-estableciendo relaciones uno a muchos y muchos a muchos según los procesos
-identificados.
-Configuración del Entorno de Desarrollo: La configuración de AppSheet implicó la creación
-de un workspace institucional, establecimiento de permisos de acceso segmentados por
-roles (administrador, operador, consulta) y configuración de integraciones con servicios de
-Google Cloud Platform. Se implementaron medidas de seguridad incluyendo autenticación
-mediante cuentas institucionales y restricciones de acceso basadas en direcciones IP de la
-universidad.
-Como evidencia del progreso alcanzado, se generó documentación técnica completa que
-incluye especificaciones funcionales detalladas y prototipos de interfaces de usuario. Las
-imágenes de los formularios del primer parcial muestran las primeras interfaces
-desarrolladas, incluyendo formularios de registro con validación automática de datos y
-paneles de navegación intuitivos que reflejan los procesos administrativos identificados.
+
+2.3. Descripción Operativa de las Actividades Ejecutadas
+
+2.3.1. Primer Parcial (Marzo - Abril 2025):
+
+Durante la etapa inicial de la práctica profesional, se ejecutó un análisis exhaustivo y sistematico de los procesos administrativos existentes en la Unidad de Proyectos Especiales y Formación Permanente. Esta fase comprendió múltiples actividades interconectadas que sentaron las bases para el desarrollo posterior del sistema.
+
+Se realizaron las siguientes actividades:
+
+Análisis de Requerimientos Funcionales y No Funcionales: El proceso de análisis comenzó con la observación directa de los procedimientos manuales utilizados para el registro de estudiantes, inscripciones a cursos y gestión de calificaciones. Se identificó que estos procesos consumían aproximadamente 30 minutos por estudiante debido a la búsqueda manual de documentos, verificación de requisitos y transcripción de datos en formularios físicos.
+
+Mediante entrevistas estructuradas con el personal administrativo y la supervisora Ing. Silvana Gutiérrez Suzaño, se documentaron 15 requerimientos funcionales principales, incluyendo la necesidad de automatizar el registro estudiantil, gestionar inscripciones por módulos, generar reportes automáticos y mantener un historial académico digitalizado. Los requerimientos no funcionales identificados incluyeron la necesidad de un sistema intuitivo para usuarios no técnicos, capacidad de funcionamiento en dispositivos móviles, tiempos de respuesta menores a 5 segundos y compatibilidad con herramientas de Google Workspace ya utilizadas por la institución.
+
+Diseño de Arquitectura del Sistema: Se estableció una arquitectura híbrida que combina AppSheet como plataforma de desarrollo de aplicaciones de bajo código con Google Sheets como base de datos relacional. Esta decisión se fundamentó en la familiaridad del personal con herramientas de Google y la necesidad de implementar una solución que no requiriera infraestructura compleja. Se diseñó un modelo entidad-relación que incluye cinco entidades principales: Estudiantes, Capacitadores, Módulos, Inscripciones y Calificaciones, estableciendo relaciones uno a muchos y muchos a muchos según los procesos identificados.
+
+Configuración del Entorno de Desarrollo: La configuración de AppSheet implicó la creación de un workspace institucional, establecimiento de permisos de acceso segmentados por roles (administrador, operador, consulta) y configuración de integraciones con servicios de Google Cloud Platform. Se implementaron medidas de seguridad incluyendo autenticación mediante cuentas institucionales y restricciones de acceso basadas en direcciones IP de la universidad.
+
+Como evidencia del progreso alcanzado, se generó documentación técnica completa que incluye especificaciones funcionales detalladas y prototipos de interfaces de usuario. Las imágenes de los formularios del primer parcial muestran las primeras interfaces desarrolladas, incluyendo formularios de registro con validación automática de datos y paneles de navegación intuitivos que reflejan los procesos administrativos identificados.
+
 2.3.2. Segundo Parcial (Mayo 2025):
-La segunda fase se caracterizó por el desarrollo intensivo de funcionalidades y la
-integración de tecnologías avanzadas de inteligencia artificial. Esta etapa representó el
-núcleo técnico del proyecto, donde se materializaron los requerimientos identificados en
-soluciones funcionales.
+
+La segunda fase se caracterizó por el desarrollo intensivo de funcionalidades y la integración de tecnologías avanzadas de inteligencia artificial. Esta etapa representó el núcleo técnico del proyecto, donde se materializaron los requerimientos identificados en soluciones funcionales.
+
 Se desarrollaron las siguientes actividades:
-Desarrollo Completo de Módulos del Sistema: Se desarrollaron cinco módulos principales
-interconectados que abordan integralmente los procesos administrativos de la unidad. El
-módulo de gestión de estudiantes incluye funcionalidades para registro completo con
-validación automática de datos, generación de códigos únicos de identificación,
-almacenamiento de fotografías y documentos digitalizados, y seguimiento del historial
-académico. Este módulo procesa información de contacto, datos académicos previos,
-información socioeconómica y preferencias de horarios.
-El módulo de gestión de capacitadores permite el registro de instructores con sus
-especialidades, disponibilidad horaria, certificaciones y evaluaciones de desempeño. Se
-implementó un sistema de asignación automática que considera la carga de trabajo,
-especialización en idiomas específicos y disponibilidad temporal.
-El módulo de gestión de cursos y módulos académicos facilita la creación de ofertas
-educativas con definición de prerrequisitos, duración, modalidades (presencial, virtual,
-híbrida), costos y cupos máximos. Se integró un calendario académico que previene
-conflictos de horarios y optimiza el uso de aulas.
-Integración con Inteligencia Artificial: La incorporación de Gemini IA representó un avance
-significativo en las capacidades del sistema. Se desarrolló una API personalizada utilizando
-Python y Flask que actúa como intermediario entre AppSheet y los servicios de Gemini IA.
-Esta integración permite funcionalidades como análisis predictivo de abandono estudiantil
-basado en patrones de asistencia y calificaciones, generación automática de
-recomendaciones personalizadas para estudiantes según su progreso académico, y
-procesamiento de lenguaje natural para consultas administrativas complejas.
-Desarrollo de API Personalizada: Se creó una API REST robusta que gestiona la
-comunicación entre diferentes componentes del sistema. Esta API se encarga de servir la
-información del sistema al modelo inteligente Gemini IA para poder realizar las funciones
-de inteligencia artificial como la redacción automática de informes predictivos, llenado de
-datos automáticamente, etc.
-Las evidencias documentales en los formularios del segundo parcial demuestran el nivel de
-diseño alcanzado en las interfaces desarrolladas, mostrando dashboards interactivos con
-métricas en tiempo real, formularios adaptativos que cambian según el tipo de usuario, y
-reportes generados automáticamente con gráficos estadísticos que facilitan la toma de
-decisiones administrativas.
+
+Desarrollo Completo de Módulos del Sistema: Se desarrollaron cinco módulos principales interconectados que abordan integralmente los procesos administrativos de la unidad. El módulo de gestión de estudiantes incluye funcionalidades para registro completo con validación automática de datos, generación de códigos únicos de identificación, almacenamiento de fotografías y documentos digitalizados, y seguimiento del historial académico. Este módulo procesa información de contacto, datos académicos previos, información socioeconómica y preferencias de horarios.
+
+El módulo de gestión de capacitadores permite el registro de instructores con sus especialidades, disponibilidad horaria, certificaciones y evaluaciones de desempeño. Se implementó un sistema de asignación automática que considera la carga de trabajo, especialización en idiomas específicos y disponibilidad temporal.
+
+El módulo de gestión de cursos y módulos académicos facilita la creación de ofertas educativas con definición de prerrequisitos, duración, modalidades (presencial, virtual, híbrida), costos y cupos máximos. Se integró un calendario académico que previene conflictos de horarios y optimiza el uso de aulas.
+
+Integración con Inteligencia Artificial: La incorporación de Gemini IA representó un avance significativo en las capacidades del sistema. Se desarrolló una API personalizada utilizando Python y Flask que actúa como intermediario entre AppSheet y los servicios de Gemini IA. Esta integración permite funcionalidades como análisis predictivo de abandono estudiantil basado en patrones de asistencia y calificaciones, generación automática de recomendaciones personalizadas para estudiantes según su progreso académico, y procesamiento de lenguaje natural para consultas administrativas complejas.
+
+Desarrollo de API Personalizada: Se creó una API REST robusta que gestiona la comunicación entre diferentes componentes del sistema. Esta API se encarga de servir la información del sistema al modelo inteligente Gemini IA para poder realizar las funciones de inteligencia artificial como la redacción automática de informes predictivos, llenado de datos automáticamente, etc.
+
+Las evidencias documentales en los formularios del segundo parcial demuestran el nivel de diseño alcanzado en las interfaces desarrolladas, mostrando dashboards interactivos con métricas en tiempo real, formularios adaptativos que cambian según el tipo de usuario, y reportes generados automáticamente con gráficos estadísticos que facilitan la toma de decisiones administrativas.
+
 2.3.3. Tercer Parcial (Junio - Julio 2025):
-La fase final se enfocó en la validación exhaustiva del sistema desarrollado, corrección de
-errores identificados y la socialización efectiva con los usuarios finales. Esta etapa fue
-crucial para garantizar la funcionalidad, usabilidad y aceptación del sistema por parte del
-personal administrativo.
-Pruebas Sistemáticas del Prototipo: Se implementó un protocolo de pruebas que incluyó
-testing funcional, pruebas de integración, validación de datos y pruebas de usabilidad. Las
-pruebas funcionales abarcaron cada módulo individualmente, verificando que todas las
-operaciones CRUD (crear, leer, actualizar, eliminar) funcionaran correctamente. Se
-probaron 17 casos de uso diferentes, desde el registro básico de estudiantes hasta la
-generación de reportes complejos con múltiples filtros.
-Las pruebas de integración verificaron que los datos fluyeran correctamente entre
-médulos, que las validaciones cruzadas funcionaran adecuadamente y que la
-sincronización con servicios externos mantuviera consistencia. Se simularon escenarios de
-carga con 10 usuarios concurrentes para evaluar el rendimiento del sistema en condiciones
-reales de operación.
-La validación de datos incluyó verificación de integridad referencial, consistencia temporal
-de fechas académicas, y correcta aplicación de reglas de negocio. Se identificaron y
-corrigieron 12 errores menores relacionados principalmente con validaciones de formato
-y mensajes de error poco claros.
-Socialización y Capacitación del Personal: Se realizo una sesión de capacitación para el
-personal administrativo y el plantel docente de la escuela técnica para asegurar el uso
-correcto del sistema, con el fin de cumplir su propósito de gestionar la información
-académica de manera eficiente y la automatización de procesos que anteriormente eran
-manuales.
-Actualización de Plataformas Digitales: Paralelamente al desarrollo del sistema principal,
-se ejecutó una renovación integral de la presencia digital de la unidad. Se actualizó la página
-web institucional con tecnologías modernas (HTMLS, CSS3, JavaScript ES6, Tailwind.y
-Vue.js), implementando diseño responsivo que garantiza visualización óptima en
-dispositivos móviles y de escritorio.
-Se
-desarrolló
-contenido
-audiovisual profesional
-para
-redes
-sociales,
-incluyendo
-5
-videos
-promocionales,
-15
-flyers
-informativos
-y
-material
-gráfico
-que
-incrementó
-la
-interacción
-en
-redes sociales en un 40%.
-Los
-anexos
-de
-los
-formularios
-del
-tercer
-parcial
-proporcionan
-evidencia
-visual
-del
-nivel
-de
-sofisticación
-alcanzado
-en
-las
-pruebas
-realizadas,
-mostrando
-interfaces pulidas
-con
-navegación
-intuitiva,
-reportes
-automáticos
-con
-análisis
-estadísticos,
-y
-documentación
-de
-la
-socialización
-exitosa con
-usuarios
-finales
-que
-expresaron
-alta
-satisfacción
-con
-la
-solución
-desarrollada.
+
+La fase final se enfocó en la validación exhaustiva del sistema desarrollado, corrección de errores identificados y la socialización efectiva con los usuarios finales. Esta etapa fue crucial para garantizar la funcionalidad, usabilidad y aceptación del sistema por parte del personal administrativo.
+
+Pruebas Sistemáticas del Prototipo: Se implementó un protocolo de pruebas que incluyó testing funcional, pruebas de integración, validación de datos y pruebas de usabilidad. Las pruebas funcionales abarcaron cada módulo individualmente, verificando que todas las operaciones CRUD (crear, leer, actualizar, eliminar) funcionaran correctamente. Se probaron 17 casos de uso diferentes, desde el registro básico de estudiantes hasta la generación de reportes complejos con múltiples filtros.
+
+Las pruebas de integración verificaron que los datos fluyeran correctamente entre médulos, que las validaciones cruzadas funcionaran adecuadamente y que la sincronización con servicios externos mantuviera consistencia. Se simularon escenarios de carga con 10 usuarios concurrentes para evaluar el rendimiento del sistema en condiciones reales de operación.
+
+La validación de datos incluyó verificación de integridad referencial, consistencia temporal de fechas académicas, y correcta aplicación de reglas de negocio. Se identificaron y corrigieron 12 errores menores relacionados principalmente con validaciones de formato y mensajes de error poco claros.
+
+Socialización y Capacitación del Personal: Se realizo una sesión de capacitación para el personal administrativo y el plantel docente de la escuela técnica para asegurar el uso correcto del sistema, con el fin de cumplir su propósito de gestionar la información académica de manera eficiente y la automatización de procesos que anteriormente eran manuales.
+
+Actualización de Plataformas Digitales: Paralelamente al desarrollo del sistema principal, se ejecutó una renovación integral de la presencia digital de la unidad. Se actualizó la página web institucional con tecnologías modernas (HTMLS, CSS3, JavaScript ES6, Tailwind.y Vue.js), implementando diseño responsivo que garantiza visualización óptima en dispositivos móviles y de escritorio.
+
+Se desarrolló contenido audiovisual profesional para redes sociales, incluyendo 5 videos promocionales, 15 flyers informativos y material gráfico que incrementó la interacción en redes sociales en un 40%.
+
+Los anexos de los formularios del tercer parcial proporcionan evidencia visual del nivel de sofisticación alcanzado en las pruebas realizadas, mostrando interfaces pulidas con navegación intuitiva, reportes automáticos con análisis estadísticos, y documentación de la socialización exitosa con usuarios finales que expresaron alta satisfacción con la solución desarrollada.
+
 2.4. Dificultades Durante el Período de Práctica
+
 2.4.1. Dificultades Técnicas:
-Integración
-de
-APIs
-y
-Servicios
-Externos:
-La
-conectividad
-entre
-AppSheet
-y
-Gemini
-IA
-presentó
-desafíos
-técnicos
-significativos
-que requirieron
-soluciones
-innovadoras.
-Inicialmente,
-las
-limitaciones
-de
-AppSheet
-para
-llamadas
-API
-complejas
-obligaron
-al
-desarrollo
-de
-una capa
-de
-abstracción intermedia
-utilizando
-Google
-Apps
-Script
-y
-posteriormente
-una
-API
-personalizada
-en
-Python.
-Este
-proceso
-implicó
-el
-manejo
-de
-autenticación
-OAuth
-2.0,
-gestión
-de
-tokens
-de
-acceso
-con
-renovación
-automática,
-e
-implementación
-de
-mecanismos
-de retry
-para
-garantizar
-robustez
-ante
-fallos
-temporales
-de
-conectividad.
-La
-latencia
-en
-las
-respuestas
-de
-Gemini
-IA
-(promedio
-de 2-4
-segundos)
-requirió
-la
-implementación
-de
-indicadores
-de
-carga
-y
-procesamiento
-asíncrono
-para
-mantener
-una
-experiencia
-de
-usuario
-fluida.
-Normalización
-de
-Datos
-Legacy:
-La
-digitalización
-de
-información
-histórica
-del
-período 2020-
-2025 presentó
-complejidades
-inesperadas.
-Los
-datos
-se
-encontraban
-dispersos
-en
-13
-archivos
-Excel
-diferentes
-con
-formatos
-inconsistentes,
-nombres
-de
-campos
-variables
-y
-criterios de
-validación
-divergentes.
-Se
-identificaron
-26
-registros
-duplicados
-con
-variaciones
-en
-nombres
-y
-13
-casos
-de
-estudiantes
-con
-múltiples inscripciones
-no
-documentadasadecuadamente.
-El
-proceso
-de
-normalización
-requirió
-el
-desarrollo
-de
-algoritmos
-de
-coincidencia
-fuzzy para
-identificar
-duplicados
-con
-variaciones ortográficas,
-implementación
-de reglas de
-validación
-retrospectiva
-para datos faltantes,
-y
-creación
-de
-procedimientos
-de
-auditoría para verificar
-la
-integridad
-de
-la
-migración.
-Se
-desarrolló
-un script de
-Python que automatizó
-el
-80%
-del
-proceso
-de limpieza,
-reduciendo
-el
-tiempo estimado
-de
-migración
-de 18
-horas
-a
-8
-horas.
+
+Integración de APIs y Servicios Externos: La conectividad entre AppSheet y Gemini IA presentó desafíos técnicos significativos que requirieron soluciones innovadoras. Inicialmente, las limitaciones de AppSheet para llamadas API complejas obligaron al desarrollo de una capa de abstracción intermedia utilizando Google Apps Script y posteriormente una API personalizada en Python. Este proceso implicó el manejo de autenticación OAuth 2.0, gestión de tokens de acceso con renovación automática, e implementación de mecanismos de retry para garantizar robustez ante fallos temporales de conectividad. La latencia en las respuestas de Gemini IA (promedio de 2-4 segundos) requirió la implementación de indicadores de carga y procesamiento asíncrono para mantener una experiencia de usuario fluida.
+
+Normalización de Datos Legacy: La digitalización de información histórica del período 2020-2025 presentó complejidades inesperadas. Los datos se encontraban dispersos en 13 archivos Excel diferentes con formatos inconsistentes, nombres de campos variables y criterios de validación divergentes. Se identificaron 26 registros duplicados con variaciones en nombres y 13 casos de estudiantes con múltiples inscripciones no documentadasadecuadamente. El proceso de normalización requirió el desarrollo de algoritmos de coincidencia fuzzy para identificar duplicados con variaciones ortográficas, implementación de reglas de validación retrospectiva para datos faltantes, y creación de procedimientos de auditoría para verificar la integridad de la migración. Se desarrolló un script de Python que automatizó el 80% del proceso de limpieza, reduciendo el tiempo estimado de migración de 18 horas a 8 horas.
+
 2.4.2. Dificultades Administrativas:
-*
-Coordinación
-de
-Horarios:
-La
-mudanza
-de
-oficinas
-durante
-el
-período
-de
-práctica
-afectó
-temporalmente
-el
-acceso
-a
-recursos
-*
--
-Disponibilidad
-de
-Personal:
-La
-coincidencia
-con
-períodos
-académicos
-limitó
-la
-disponibilidad de usuarios para pruebas del sistema
+
+* Coordinación de Horarios: La mudanza de oficinas durante el período de práctica afectó temporalmente el acceso a recursos
+* Disponibilidad de Personal: La coincidencia con períodos académicos limitó la disponibilidad de usuarios para pruebas del sistema
+
 2.4.3. Dificultades de Infraestructura:
-*
--
-Conectividad:
-Limitaciones intermitentes
-en
-la
-conectividad
-a
-internet
-afectaron
-las
-pruebas
-de
-integración
-con
-servicios cloud
-*
--
-Hardware:
-Algunos equipos
-del
-aula
-C2
-requerían
-mantenimiento
-y
-actualización
+
+* Conectividad: Limitaciones intermitentes en la conectividad a internet afectaron las pruebas de integración con servicios cloud
+* Hardware: Algunos equipos del aula C2 requerían mantenimiento y actualización
+
 2.5. Logros Alcanzados Durante el Período de Práctica
+
 2.5.1. Logros Técnicos:
-Optimización
-de
-Tiempos
-de
-Procesamiento:
-La
-implementación
-del
-sistema
-resultó
-en
-mejoras
-cuantificables
-significativas
-en
-los
-procesos
-administrativos.
-El
-tiempo
-promedio
-de
-registro
-de un
-nuevo
-estudiante
-se
-redujo
-de 20
-minutos
-(proceso
-manual)
-a
-5
-minutos
-(proceso
-digitalizado),
-representando
-una
-mejora
-de
-eficiencia
-del
-83%.
-Esta
-optimización
-se
-logró
-mediante
-la
-eliminación
-de
-transcripción
-manual
-de
-datos, validación
-automática
-de
-información,
-y
-generación
-instantánea
-de
-códigos
-de
-identificación
-estudiantil.
-El
-proceso
-de
-inscripción
-a
-módulos académicos experimentó
-una
-reducción temporal
-del
-75%,
-de
-20
-minutos
-promedio
-a
-5
-minutos,
-gracias
-a
-la
-verificación
-automática
-de
-prerrequisitos, consulta
-instantánea
-de
-disponibilidad
-de
-cupos,
-y
-generación automática
-de
-documentos
-de inscripción.
-La
-generación
-de
-reportes
-académicos
-se
-optimizó
-dramáticamente, reduciendo
-el
-tiempo
-de
-elaboración
-de
-reportes
-mensuales
-de
-8
-horas
-a
-15
-minutos mediante
-consultas
-automatizadas
-y
-formateo
-predefinido.
-Reducción
-de
-Errores
-y
-Mejora
-en
-Calidad
-de
-Datos:
-Se
-documentó
-una reducción
-del
-90%
-en
-errores
-de
-transcripción
-de datos,
-eliminando prácticamente
-los
-problemas
-relacionados
-con
-información
-ilegible,
-datos faltantes
-e
-inconsistencias
-de
-formato.
-La
-implementación de validaciones automáticas previene errores como fechas inválidas,
-códigos de identificación duplicados e inconsistencias en información de contacto.
+
+Optimización de Tiempos de Procesamiento: La implementación del sistema resultó en mejoras cuantificables significativas en los procesos administrativos. El tiempo promedio de registro de un nuevo estudiante se redujo de 20 minutos (proceso manual) a 5 minutos (proceso digitalizado), representando una mejora de eficiencia del 83%. Esta optimización se logró mediante la eliminación de transcripción manual de datos, validación automática de información, y generación instantánea de códigos de identificación estudiantil.
+
+El proceso de inscripción a módulos académicos experimentó una reducción temporal del 75%, de 20 minutos promedio a 5 minutos, gracias a la verificación automática de prerrequisitos, consulta instantánea de disponibilidad de cupos, y generación automática de documentos de inscripción.
+
+La generación de reportes académicos se optimizó dramáticamente, reduciendo el tiempo de elaboración de reportes mensuales de 8 horas a 15 minutos mediante consultas automatizadas y formateo predefinido.
+
+Reducción de Errores y Mejora en Calidad de Datos: Se documentó una reducción del 90% en errores de transcripción de datos, eliminando prácticamente los problemas relacionados con información ilegible, datos faltantes e inconsistencias de formato. La implementación de validaciones automáticas previene errores como fechas inválidas, códigos de identificación duplicados e inconsistencias en información de contacto.
+
 2.5.2. Logros Administrativos:
-Integración Exitosa de Inteligencia Artificial: La incorporación de Gemini IA estableció a la
-unidad como pionera en el uso de inteligencia artificial para gestión académica en el
-contexto universitario local. Se implementaron funcionalidades como análisis predictivo de
-rendimiento estudiantil, generación automática de recomendaciones académicas
-personalizadas, y procesamiento de consultas en lenguaje natural que permite al personal
-administrativo obtener información compleja mediante preguntas cotidianas.
-El sistema de IA procesa y analiza patrones en los datos académicos, identificando
-estudiantes en riesgo de abandono con 85% de precisión, permitiendo intervenciones
-tempranas y personalizadas. Adicionalmente, genera insights automáticos sobre
-tendencias de inscripción, preferencias de horarios y demanda de cursos específicos.
-Establecimiento de Base para Escalabilidad: El sistema desarrollado utiliza arquitectura
-modular que facilita la incorporación de nuevas funcionalidades sin afectar módulos
-existentes. Se implementaron APIs estandarizadas que permiten integración futura con
-sistemas universitarios centrales, pasarelas de pago en línea, y plataformas de educación
-virtual.
-Se estableció documentación técnica completa que incluye diagramas de arquitectura,
-especificaciones de APIs, guías de mantenimiento y procedimientos de actualización. Esta
-documentación garantiza la sostenibilidad del proyecto y facilita futuras expansiones del
-sistema.
+
+Integración Exitosa de Inteligencia Artificial: La incorporación de Gemini IA estableció a la unidad como pionera en el uso de inteligencia artificial para gestión académica en el contexto universitario local. Se implementaron funcionalidades como análisis predictivo de rendimiento estudiantil, generación automática de recomendaciones académicas personalizadas, y procesamiento de consultas en lenguaje natural que permite al personal administrativo obtener información compleja mediante preguntas cotidianas.
+
+El sistema de IA procesa y analiza patrones en los datos académicos, identificando estudiantes en riesgo de abandono con 85% de precisión, permitiendo intervenciones tempranas y personalizadas. Adicionalmente, genera insights automáticos sobre tendencias de inscripción, preferencias de horarios y demanda de cursos específicos.
+
+Establecimiento de Base para Escalabilidad: El sistema desarrollado utiliza arquitectura modular que facilita la incorporación de nuevas funcionalidades sin afectar módulos existentes. Se implementaron APIs estandarizadas que permiten integración futura con sistemas universitarios centrales, pasarelas de pago en línea, y plataformas de educación virtual.
+
+Se estableció documentación técnica completa que incluye diagramas de arquitectura, especificaciones de APIs, guías de mantenimiento y procedimientos de actualización. Esta documentación garantiza la sostenibilidad del proyecto y facilita futuras expansiones del sistema.
+
 2.5.3. Logros Institucionales:
-Mejora en Experiencia de Usuario: Los estudiantes y personal reportaron mejoras
-significativas en la experiencia de interacción con los servicios administrativos. Se
-implementaron interfaces intuitivas con navegación simplificada, mensajes de error claros
-e informativos, y procesos de autoservicio que reducen la dependencia de asistencia
-presencial.
+
+Mejora en Experiencia de Usuario: Los estudiantes y personal reportaron mejoras significativas en la experiencia de interacción con los servicios administrativos. Se implementaron interfaces intuitivas con navegación simplificada, mensajes de error claros e informativos, y procesos de autoservicio que reducen la dependencia de asistencia presencial.
+
 CAPÍTULO III: APORTES DEL PRACTICANTE
+
 3.1. En el Aspecto Cognoscitivo (Conocimientos)
+
 3.1.1. Transferencia de Conocimientos Técnicos:
+
 El desarrollo de la práctica permitió la transferencia de conocimientos especializados en:
-Desarrollo de Aplicaciones de bajo Código: Se introdujo el uso de AppSheet como
-herramienta de desarrollo ágil, permitiendo al personal administrativo comprender
-las posibilidades de automatización sin requerir conocimientos avanzados de
-programación.
-Inteligencia Artificial Aplicada: Se implementaron funcionalidades de Gemini IA e
-IAStudio, demostrando aplicaciones prácticas de inteligencia artificial en procesos
-administrativos educativos.
-Gestión de Bases de Datos: Se establecieron estructuras de datos normalizadas y
-eficientes para la gestión de información académica.
+
+Desarrollo de Aplicaciones de bajo Código: Se introdujo el uso de AppSheet como herramienta de desarrollo ágil, permitiendo al personal administrativo comprender las posibilidades de automatización sin requerir conocimientos avanzados de programación.
+
+Inteligencia Artificial Aplicada: Se implementaron funcionalidades de Gemini IA e IAStudio, demostrando aplicaciones prácticas de inteligencia artificial en procesos administrativos educativos.
+
+Gestión de Bases de Datos: Se establecieron estructuras de datos normalizadas y eficientes para la gestión de información académica.
+
 3.1.2. Marketing Digital:
-Gestión de Redes Sociales: Se practicaron conocimientos sobre estrategias de
-marketing digital, creación de contenido atractivo y gestión de presencia en línea.
-Desarrollo Web: Se actualizaron las competencias del personal en el manejo de
-plataformas web y creación de contenido digital.
+
+Gestión de Redes Sociales: Se practicaron conocimientos sobre estrategias de marketing digital, creación de contenido atractivo y gestión de presencia en línea.
+
+Desarrollo Web: Se actualizaron las competencias del personal en el manejo de plataformas web y creación de contenido digital.
+
 3.2. En el Aspecto Procedimental (Mejora de Procesos)
+
 3.2.1. Automatización de Procesos Administrativos:
-Registro de Estudiantes: Se estableció un proceso digitalizado que reduce el tiempo
-de registro de 30 minutos a 5 minutos por estudiante.
-Gestión de Inscripciones: Se implementó un sistema que permite el seguimiento en
-tiempo real del estado de inscripciones y pagos.
-Generación de Reportes: Se desarrollaron funcionalidades que permiten generar
-reportes académicos en segundos, comparado con horas de trabajo manual
-anterior.
+
+Registro de Estudiantes: Se estableció un proceso digitalizado que reduce el tiempo de registro de 30 minutos a 5 minutos por estudiante.
+
+Gestión de Inscripciones: Se implementó un sistema que permite el seguimiento en tiempo real del estado de inscripciones y pagos.
+
+Generación de Reportes: Se desarrollaron funcionalidades que permiten generar reportes académicos en segundos, comparado con horas de trabajo manual anterior.
+
 3.2.2. Optimización de Flujos de Trabajo:
-* - Integración de Sistemas: Se estableció conectividad entre diferentes módulos,
-eliminando la duplicación de datos y reduciendo errores.
-* Validación Automática: Se implementaron mecanismos de validación que
-previenen errores de captura de datos.
-* Backup Automático: Se configuraron respaldos automáticos que garantizan la
-seguridad de la información.
+
+* Integración de Sistemas: Se estableció conectividad entre diferentes módulos, eliminando la duplicación de datos y reduciendo errores.
+* Validación Automática: Se implementaron mecanismos de validación que previenen errores de captura de datos.
+* Backup Automático: Se configuraron respaldos automáticos que garantizan la seguridad de la información.
+
 3.3. En el Aspecto Actitudinal
+
 3.3.1. Cultura de Innovación:
-La implementación del proyecto fomentó una actitud positiva hacia la adopción de nuevas
-tecnologías entre el personal de la unidad. Se observó un incremento en la disposición del
-personal
-para
-explorar
-y
-utilizar
-herramientas
-digitales
-en sus
-actividades
-cotidianas.
+
+La implementación del proyecto fomentó una actitud positiva hacia la adopción de nuevas tecnologías entre el personal de la unidad. Se observó un incremento en la disposición del personal para explorar y utilizar herramientas digitales en sus actividades cotidianas.
+
 3.3.2. Colaboración Interdisciplinaria:
-Se estableció un ambiente de trabajo colaborativo donde el conocimiento técnico se
-complementó con la experiencia administrativa del personal de la unidad, generando
-sinergias que beneficiaron el desarrollo del proyecto.
+
+Se estableció un ambiente de trabajo colaborativo donde el conocimiento técnico se complementó con la experiencia administrativa del personal de la unidad, generando sinergias que beneficiaron el desarrollo del proyecto.
+
 3.3.3. Orientación a Resultados:
-Se promovió una mentalidad enfocada en la medición de resultados y la mejora continua,
-estableciendo
-métricas
-de
-eficiencia
-que
-permiten
-evaluar
-el
-impacto
-de
-las
-mejoras
-implementadas.
+
+Se promovió una mentalidad enfocada en la medición de resultados y la mejora continua, estableciendo métricas de eficiencia que permiten evaluar el impacto de las mejoras implementadas.
+
 3.3.4. Responsabilidad Social:
-El proyecto contribuyó a la democratización del acceso a la educación mediante la mejora
-en los procesos de inscripción y gestión académica, facilitando el acceso de estudiantes de
-diferentes sectores socioeconómicos.
+
+El proyecto contribuyó a la democratización del acceso a la educación mediante la mejora en los procesos de inscripción y gestión académica, facilitando el acceso de estudiantes de diferentes sectores socioeconómicos.
+
 CONCLUSIONES
-1. Automatización Exitosa: Se logró implementar exitosamente un sistema de
-información que automatiza los procesos administrativos de la Unidad de Proyectos
-Especiales y Formación Permanente, reduciendo significativamente los tiempos de
-procesamiento y mejorando la eficiencia operativa.
-2. Integración Tecnológica Avanzada: La incorporación de tecnologías como
-AppSheet, Gemini IA e IAStudio demostró ser altamente efectiva para el desarrollo
-de soluciones educativas, proporcionando funcionalidades avanzadas con un
-enfoque accesible para usuarios no técnicos.
-3. Mejora en la Gestión Académica: El prototipo desarrollado permite una gestión
-más eficiente de la información académica, facilitando el seguimiento de
-estudiantes, la generación de reportesy la toma de decisiones basada en datos.
-4. Impacto en Marketing Digital: Las estrategias de marketing digital implementadas
-resultaron en una mayor visibilidad de los programas ofrecidos por la unidad, como
-evidencian las actualizaciones en la página web y el contenido de redes sociales.
-5. Transferencia de Conocimientos: Se logró una transferencia efectiva de
-conocimientos técnicos al personal de la unidad, garantizando la sostenibilidad y el
-mantenimiento del sistema desarrollado.
-6. Optimización de Recursos: La digitalización de procesos resultó en una reducción
-significativa del uso de recursos físicos (papel, tiempo, materiales de impresión),
-contribuyendo a la eficiencia económica y ambiental de la institución.
-7. Base para Escalabilidad: El sistema desarrollado constituye una base sólida para
-futuras expansiones y mejoras, permitiendo la incorporación de nuevos módulos y
-funcionalidades según las necesidades evolutivas de la institución.
+
+1. Automatización Exitosa: Se logró implementar exitosamente un sistema de información que automatiza los procesos administrativos de la Unidad de Proyectos Especiales y Formación Permanente, reduciendo significativamente los tiempos de procesamiento y mejorando la eficiencia operativa.
+
+2. Integración Tecnológica Avanzada: La incorporación de tecnologías como AppSheet, Gemini IA e IAStudio demostró ser altamente efectiva para el desarrollo de soluciones educativas, proporcionando funcionalidades avanzadas con un enfoque accesible para usuarios no técnicos.
+
+3. Mejora en la Gestión Académica: El prototipo desarrollado permite una gestión más eficiente de la información académica, facilitando el seguimiento de estudiantes, la generación de reportesy la toma de decisiones basada en datos.
+
+4. Impacto en Marketing Digital: Las estrategias de marketing digital implementadas resultaron en una mayor visibilidad de los programas ofrecidos por la unidad, como evidencian las actualizaciones en la página web y el contenido de redes sociales.
+
+5. Transferencia de Conocimientos: Se logró una transferencia efectiva de conocimientos técnicos al personal de la unidad, garantizando la sostenibilidad y el mantenimiento del sistema desarrollado.
+
+6. Optimización de Recursos: La digitalización de procesos resultó en una reducción significativa del uso de recursos físicos (papel, tiempo, materiales de impresión), contribuyendo a la eficiencia económica y ambiental de la institución.
+
+7. Base para Escalabilidad: El sistema desarrollado constituye una base sólida para futuras expansiones y mejoras, permitiendo la incorporación de nuevos módulos y funcionalidades según las necesidades evolutivas de la institución.
+
 RECOMENDACIONES
-1. Implementacién Gradual: Se recomienda proceder con la implementación
-definitiva del sistema de manera gradual, comenzando con el módulo de registro
-de estudiantes y expandiendo progresivamente a otros módulos.
-Capacitación
-Continua:
-Es
-fundamental
-establecer
-un
-programa
-de
-capacitación
-continua
-para
-el
-personal administrativo,
-asegurando
-el
-aprovechamiento
-óptimo
-de
-todas
-las
-funcionalidades
-del
-sistema.
-Monitoreo
-y
-Evaluación:
-Se
-sugiere
-implementar
-un
-sistema
-de
-monitoreo
-continuo
-que
-permita
-evaluar
-el
-rendimiento
-del
-sistema
-y
-identificar
-oportunidades
-de
-mejora.
-Respaldo
-y
-Seguridad:
-Es
-crucial
-establecer
-protocolos robustos
-de
-respaldo
-de
-información
-y
-medidas
-de
-seguridad
-que protejan
-los
-datos
-académicos
-sensibles.
-Expansión
-Funcional:
-Se
-recomienda
-considerar
-la
-incorporación
-de
-funcionalidades
-adicionales
-como:
-o
-Sistema
-de
-notificaciones
-automáticas
-o
-Portal
-de
-estudiantes
-para
-consulta
-de
-calificaciones
-o
-Integración
-con
-sistemas
-de
-pago
-en línea
-o
-Generación
-automática
-de
-certificados
-Actualización Tecnológica:
-Es
-importante
-mantener
-las
-tecnologías
-utilizadas
-actualizadas,
-especialmente
-las
-integraciones
-con
-servicios
-de
-inteligencia
-artificial
-que
-evolucionan
-constantemente.
-Documentación
-Técnica:
-Se
-sugiere desarrollar
-documentación
-técnica
-completa
-que
-facilite
-el
-mantenimiento
-y
-las
-futuras
-actualizaciones
-del
-sistema.
-Evaluación
-de
-Impacto:
-Se
-recomienda
-realizar
-evaluaciones
-periódicas
-del
-impacto
-del
-sistema
-en
-la
-eficiencia
-operativa
-y
-la
-satisfacción
-de
-los
-usuarios.
+
+1. Implementacién Gradual: Se recomienda proceder con la implementación definitiva del sistema de manera gradual, comenzando con el módulo de registro de estudiantes y expandiendo progresivamente a otros módulos.
+
+Capacitación Continua: Es fundamental establecer un programa de capacitación continua para el personal administrativo, asegurando el aprovechamiento óptimo de todas las funcionalidades del sistema.
+
+Monitoreo y Evaluación: Se sugiere implementar un sistema de monitoreo continuo que permita evaluar el rendimiento del sistema y identificar oportunidades de mejora.
+
+Respaldo y Seguridad: Es crucial establecer protocolos robustos de respaldo de información y medidas de seguridad que protejan los datos académicos sensibles.
+
+Expansión Funcional: Se recomienda considerar la incorporación de funcionalidades adicionales como:
+o Sistema de notificaciones automáticas
+o Portal de estudiantes para consulta de calificaciones
+o Integración con sistemas de pago en línea
+o Generación automática de certificados
+
+Actualización Tecnológica: Es importante mantener las tecnologías utilizadas actualizadas, especialmente las integraciones con servicios de inteligencia artificial que evolucionan constantemente.
+
+Documentación Técnica: Se sugiere desarrollar documentación técnica completa que facilite el mantenimiento y las futuras actualizaciones del sistema.
+
+Evaluación de Impacto: Se recomienda realizar evaluaciones periódicas del impacto del sistema en la eficiencia operativa y la satisfacción de los usuarios.

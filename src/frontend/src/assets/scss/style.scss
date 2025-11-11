@@ -1,0 +1,57 @@
+@import '@/assets/scss/variables';
+/*@import 'vuetify/styles/main.sass';*/
+@import 'vuetify/styles.scss';
+@import 'override';
+@import 'layout/container';
+@import 'layout/sidebar';
+@import 'layout/footer';
+@import 'layout/topbar';
+@import 'layout/horizontal';
+
+@import 'components/VAlert';
+@import 'components/VAvatar';
+@import 'components/VAutocomplete';
+@import 'components/VList';
+@import 'components/VButtons';
+@import 'components/VCard';
+@import 'components/VChip';
+@import 'components/VBadge';
+@import 'components/VBreadcrumb';
+@import 'components/VDatatable';
+@import 'components/VDialog';
+@import 'components/VPagination';
+@import 'components/VCarousel';
+@import 'components/VField';
+@import 'components/VInput';
+@import 'components/VNavigationDrawer';
+@import 'components/VShadow';
+@import 'components/VTextField';
+@import 'components/VTextarea';
+@import 'components/VTabs';
+@import 'components/VTimeline';
+
+@import 'pages/datatable';
+@import 'pages/dashboards';
+@import 'pages/editor';
+
+@import 'vue3-perfect-scrollbar/dist/vue3-perfect-scrollbar.css';
+
+.DarkDefaultTheme,
+.DarkTheme1,
+.DarkTheme2,
+.DarkTheme3,
+.DarkTheme4,
+.DarkTheme5,
+.DarkTheme6,
+.DarkTheme7,
+.DarkTheme8 {
+  @import './layout/dark';
+}
+
+@for $i from 1 through 10 {
+  $gap: $i * 4px; // Calcula el valor de gap basado en el índice del ciclo
+  $gap-var: gap-#{$i}; // Nombre de la variable de gap
+  .#{$gap-var} {
+    margin-bottom: $gap; // Aplica el valor de gap
+  }
+}

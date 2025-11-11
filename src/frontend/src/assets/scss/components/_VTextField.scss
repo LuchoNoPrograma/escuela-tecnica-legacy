@@ -1,0 +1,89 @@
+.v-text-field input {
+  font-size: 0.875rem;
+}
+
+
+.v-text-field{
+  .v-field__outline{
+    .v-field__outline__start {
+      border-radius: 0.5em 0 0 0.5em;
+      border-right: none !important;
+      box-shadow: -0.1em 0 0 0.1em rgba(0, 123, 255, 0.25) !important; // Sombra hacia la izquierda
+    }
+
+    .v-field__outline__notch {
+      border-top: none !important;
+      border-left: none !important;
+      border-right: none !important;
+      box-shadow: 0 0.1em 0 0 rgba(0, 123, 255, 0.25) !important; // Sombra hacia abajo
+    }
+
+    .v-field__outline__end {
+      border-radius: 0 0.5em 0.5em 0;
+      border-left: none !important;
+      box-shadow:
+              0 0.1em 0 0 rgba(0, 123, 255, 0.25),  // Sombra hacia abajo
+              0.1em 0 0 0 rgba(0, 123, 255, 0.25), // Sombra hacia la derecha
+              0 -0.1em 0 0 rgba(0, 123, 255, 0.25) !important; // Sombra hacia arriba
+    }
+  }
+
+  .v-field__outline:hover{
+    box-shadow: 0 0 0 0.3em rgba(0, 123, 255, 0.25) !important;
+  }
+}
+
+.v-field__outline {
+  color: rgb(var(--v-theme-inputBorder));
+}
+.inputWithbg {
+  .v-field--variant-outlined {
+    background-color: rgba(0, 0, 0, 0.025);
+  }
+}
+
+.v-select {
+  .v-field {
+    font-size: 0.875rem;
+  }
+}
+
+.pwdInput {
+  position: relative;
+  .v-input__append {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .v-field__append-inner {
+    right: -10px;
+    position: absolute;
+  }
+}
+
+/*
+
+.v-field--error{
+  .v-field__outline__start {
+    border-radius: 0.5em 0 0 0.5em;
+    border-right: none !important;
+    box-shadow: -0.1em 0 0 0.1em rgba(255, 0, 50, 0.27) !important; // Sombra hacia la izquierda
+  }
+
+  .v-field__outline__notch {
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    box-shadow: 0 0.1em 0 0 rgba(255, 0, 50, 0.27) !important; // Sombra hacia abajo
+  }
+
+  .v-field__outline__end {
+    border-radius: 0 0.5em 0.5em 0;
+    border-left: none !important;
+    box-shadow:
+            0 0.1em 0 0 rgba(255, 0, 50, 0.27),  // Sombra hacia abajo
+            0.1em 0 0 0 rgba(255, 0, 50, 0.27), // Sombra hacia la derecha
+            0 -0.1em 0 0 rgba(255, 0, 50, 0.27) !important; // Sombra hacia arriba
+  }
+}*/

@@ -1,0 +1,792 @@
+<!-- Created with Jaspersoft Studio version 7.0.0.final using JasperReports Library version 7.0.0-b478feaa9aab4375eba71de77b4ca138ad2f62aa  -->
+<jasperReport name="preinscripciones_por_curso" language="java" columnCount="1" pageWidth="612" pageHeight="792" whenNoDataType="AllSectionsNoDetail" columnWidth="552" leftMargin="30" rightMargin="30" topMargin="30" bottomMargin="30" uuid="dc96e248-e4a1-4d7a-a655-5fb4ce6ed30c" floatColumnFooter="true">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="Escuela Tecnica"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#2F428C"/>
+			<topPen lineWidth="0.5" lineColor="#2F428C"/>
+			<leftPen lineWidth="0.5" lineColor="#2F428C"/>
+			<bottomPen lineWidth="0.5" lineColor="#2F428C"/>
+			<rightPen lineWidth="0.5" lineColor="#2F428C"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#B2B6CF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#2F428C"/>
+			<topPen lineWidth="0.5" lineColor="#2F428C"/>
+			<leftPen lineWidth="0.5" lineColor="#2F428C"/>
+			<bottomPen lineWidth="0.5" lineColor="#2F428C"/>
+			<rightPen lineWidth="0.5" lineColor="#2F428C"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#2F428C"/>
+			<topPen lineWidth="0.5" lineColor="#2F428C"/>
+			<leftPen lineWidth="0.5" lineColor="#2F428C"/>
+			<bottomPen lineWidth="0.5" lineColor="#2F428C"/>
+			<rightPen lineWidth="0.5" lineColor="#2F428C"/>
+		</box>
+	</style>
+	<parameter name="impreso_por" class="java.lang.String">
+		<defaultValueExpression><![CDATA["JUAN JOSE LAURA BILBAO"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="fecha_impresion" class="java.lang.String">
+		<defaultValueExpression><![CDATA[DATEFORMAT(NOW(),"dd/MM/yyyy HH:mm:ss")]]></defaultValueExpression>
+	</parameter>
+	<parameter name="logo_cpeyfp" class="java.lang.String">
+		<defaultValueExpression><![CDATA["http://localhost:6969/img/logoCPEyFP.png"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="idMatriculado" class="java.lang.Long">
+		<defaultValueExpression><![CDATA[1L]]></defaultValueExpression>
+	</parameter>
+	<query language="SQL"><![CDATA[SELECT 
+    COALESCE(c.nombre_curso, '') AS nombre_curso,
+    COALESCE(a.arancel_curso, 0) AS arancel_curso,
+    COALESCE(CONCAT(p.nombre, ' ', p.paterno, ' ', p.materno), '') AS nombre_completo,
+    COALESCE(p.ci, '') AS ci_persona,
+    COALESCE(m.nombre, '') AS modalidad,
+    COALESCE(t.nombre, '') AS turno,
+    COALESCE(p.telefono, '') AS telefono,
+    COALESCE(TO_CHAR(ma.fecha_deposito, 'DD-MM-YYYY'), '') AS fecha_deposito,
+    COALESCE(CONCAT(c.periodo, '-', c.gestion), '') AS periodo_curso, 
+    COALESCE(c.nro_pragrama, '') AS nro_pragrama,
+    COALESCE(ma.observacion, '') AS observacion
+FROM
+    matricula ma 
+JOIN 
+    curso c ON ma.id_curso = c.id_curso
+JOIN
+    estudiante e ON e.id_estudiante = ma.id_estudiante 
+JOIN 
+    persona p ON e.id_persona = p.id_persona
+JOIN 
+    arancel a ON a.id_curso = c.id_curso
+JOIN 
+    modalidad m ON c.id_modalidad = m.id_modalidad
+LEFT JOIN 
+    turno t ON ma.id_turno = t.id_turno 
+WHERE 
+    a.id_nivel_academico = ma.id_nivel_academico 
+AND 
+    ma.id_matricula = $P{idMatriculado}]]></query>
+	<field name="nombre_curso" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_curso"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_curso"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="curso"/>
+	</field>
+	<field name="arancel_curso" class="java.lang.Double">
+		<property name="com.jaspersoft.studio.field.name" value="arancel_curso"/>
+		<property name="com.jaspersoft.studio.field.label" value="arancel_curso"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="arancel"/>
+	</field>
+	<field name="nombre_completo" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_completo"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_completo"/>
+	</field>
+	<field name="ci_persona" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="ci_persona"/>
+		<property name="com.jaspersoft.studio.field.label" value="ci_persona"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+	</field>
+	<field name="modalidad" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="modalidad"/>
+		<property name="com.jaspersoft.studio.field.label" value="modalidad"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="modalidad"/>
+	</field>
+	<field name="turno" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="turno"/>
+		<property name="com.jaspersoft.studio.field.label" value="turno"/>
+	</field>
+	<field name="telefono" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="telefono"/>
+		<property name="com.jaspersoft.studio.field.label" value="telefono"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+	</field>
+	<field name="fecha_deposito" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="fecha_deposito"/>
+		<property name="com.jaspersoft.studio.field.label" value="fecha_deposito"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="preinscripcion"/>
+	</field>
+	<field name="periodo_curso" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="periodo_curso"/>
+		<property name="com.jaspersoft.studio.field.label" value="periodo_curso"/>
+	</field>
+	<field name="nro_pragrama" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nro_pragrama"/>
+		<property name="com.jaspersoft.studio.field.label" value="nro_pragrama"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="curso"/>
+	</field>
+	<field name="observacion" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="observacion"/>
+		<property name="com.jaspersoft.studio.field.label" value="observacion"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="matricula"/>
+	</field>
+	<title height="49" splitType="Stretch">
+		<element kind="frame" uuid="dab8b2d2-3cf5-485b-a747-9c225e8af624" x="0" y="1" width="551" height="40">
+			<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			<element kind="rectangle" uuid="46deae51-6f82-4c52-8696-3401d1f2ed61" x="379" y="0" width="172" height="40">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<pen lineWidth="0.75" lineColor="#000103"/>
+			</element>
+			<element kind="rectangle" uuid="c055f312-2153-4ce0-b577-80729c9d45da" x="0" y="0" width="80" height="40">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<pen lineColor="#2F428C"/>
+			</element>
+			<element kind="staticText" uuid="26b47427-9ee8-493a-a1b8-11bf36a8f2cc" x="80" y="0" width="299" height="10" markup="none" fontSize="6.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[FORMULARIO]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="44cd7111-1b4b-4f22-a2a2-8d052d9e21e2" x="80" y="10" width="299" height="10" markup="none" fontSize="6.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[VICE-RECTORADO]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="615a4d8c-ff53-44bb-9c90-204c721488af" x="80" y="20" width="299" height="10" markup="none" fontSize="6.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[CENTRO DE PROYECTOS ESPECIALES]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="image" uuid="971a0b83-ac25-428e-91b1-18f61d6b1773" x="0" y="0" width="80" height="30" onErrorType="Blank" hImageAlign="Center" vImageAlign="Middle">
+				<expression><![CDATA[$P{logo_cpeyfp}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="6771339a-47fb-479d-8270-c57285285432" x="0" y="30" width="80" height="10" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["U.A.P"]]></expression>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.25" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="a65eb2f6-587d-4ebb-89f9-2148a209f7d7" x="379" y="4" width="172" height="10" markup="none" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[FORM. UPE 10/2014]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<bottomPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="e2470d5f-643b-42e7-b54a-9ce0fb735142" x="379" y="14" width="172" height="10" markup="none" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[VIGENCIA: 30/12/2018]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<bottomPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="996f6589-8e84-4cfc-a442-f0da232735e1" x="379" y="24" width="172" height="10" markup="none" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[VERSIÓN Nro. 1]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<bottomPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="524ab30e-18d0-4c08-9065-55a7f13ccd34" x="80" y="30" width="299" height="10" markup="none" fontSize="6.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[ESCUELA TÉCNICA]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<box>
+				<pen lineColor="#2F428C"/>
+				<topPen lineWidth="0.75" lineColor="#000103"/>
+				<leftPen lineWidth="0.75" lineColor="#000103"/>
+				<bottomPen lineWidth="0.75" lineColor="#000103"/>
+				<rightPen lineWidth="0.75" lineColor="#000103"/>
+			</box>
+		</element>
+	</title>
+	<pageHeader height="205" splitType="Stretch">
+		<element kind="frame" uuid="5f414dc0-2ce8-4d2e-97c5-242945d4199c" x="0" y="1" width="551" height="16">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<element kind="textField" uuid="f5c38c01-8d0d-48bc-ab1c-acbe26f25f0a" mode="Opaque" x="0" y="0" width="100" height="16" backcolor="#B2B6CF" markup="html" fontSize="7.0" bold="true" hTextAlign="Left" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["CURSO:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000105"/>
+					<leftPen lineWidth="0.75" lineColor="#000105"/>
+					<bottomPen lineWidth="0.75" lineColor="#000105"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="f85f8b7f-5c87-423a-979d-02c3636a148b" mode="Transparent" x="100" y="0" width="279" height="16" markup="html" fontSize="6.0" bold="false" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{nombre_curso}]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="3f9d65ac-ffb0-45bf-a26f-a0f946775a60" mode="Opaque" x="379" y="0" width="80" height="16" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["COSTO EN BS:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="94e3feaf-87cf-47b5-8c03-ee790a54eaae" mode="Transparent" x="459" y="0" width="92" height="16" markup="html" fontSize="6.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{arancel_curso}]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<box>
+				<pen lineWidth="1.0" lineColor="#2F428C"/>
+				<topPen lineWidth="0.75" lineColor="#000103"/>
+				<leftPen lineWidth="0.75" lineColor="#000103"/>
+				<bottomPen lineWidth="0.75" lineColor="#000103"/>
+				<rightPen lineWidth="0.75" lineColor="#000103"/>
+			</box>
+		</element>
+		<element kind="frame" uuid="d6efc335-322e-43e4-8970-af172497c098" x="0" y="21" width="551" height="129">
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<element kind="textField" uuid="63314511-4f8d-427f-ae61-50971de85842" mode="Opaque" x="0" y="0" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["NOMBRE COMPLETO:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="ed791853-0805-4fc5-a2a4-ead568a3ff5c" mode="Opaque" x="0" y="20" width="100" height="39" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["MODALIDAD:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="dcaf6766-650c-4204-acad-a3a446f62ca5" mode="Opaque" x="0" y="59" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["FECHA DEPOSITO:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="27e56cdf-167c-40ac-bd73-38ad2de7c11b" mode="Opaque" x="0" y="79" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["NRO PROGRAMA:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="d6029a61-f4ec-4af3-b262-10ea53c3c86e" x="100" y="0" width="279" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{nombre_completo}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="85765217-dd19-469e-854c-e07838d90a4f" x="100" y="20" width="139" height="39" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{modalidad}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="1d50df37-9db4-4d2a-ba03-53bc3d19da95" x="100" y="59" width="279" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{fecha_deposito}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="11b4bb4d-54d1-4ba1-bc12-9ba6bc5b6651" x="100" y="79" width="279" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{nro_pragrama}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="722d6c44-8337-4e77-b6d1-cce0bc915002" mode="Opaque" x="379" y="79" width="80" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["Nro. RESOLUCIÓN VICERECTORAL:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="511c93eb-4a78-4069-aea4-5c6ef0bf7cd4" mode="Opaque" x="379" y="59" width="80" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["PERIODO"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="9c66372e-db48-46df-8f1f-1f0f9ee13e64" mode="Opaque" x="379" y="20" width="80" height="39" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["CELULAR:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="0bb36e89-8334-49ae-9742-8fad79ce7835" x="459" y="20" width="92" height="39" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{telefono}]]></expression>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="dc3b2823-b357-4b9b-9978-e9dbeb443d6a" x="459" y="59" width="92" height="20" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{periodo_curso}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="54897c6a-c0b7-4832-9cde-3aa4601850d7" x="459" y="79" width="92" height="20" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["272/2016"]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4643a203-404d-44b3-9bdb-355fcd4016f7" x="459" y="0" width="92" height="20" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{ci_persona}]]></expression>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4568c085-1817-4714-b03d-9096c816f292" mode="Opaque" x="379" y="0" width="80" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["C.I.:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="8ec510e6-f9d8-4e16-b41b-afbbdd638bec" x="299" y="20" width="80" height="13" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{turno}.equals("MAÑANA") ? "X" : " "]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="72ebeff5-6d57-473b-b247-ef11e1d43d8f" mode="Opaque" x="190" y="20" width="60" height="39" markup="html" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["TURNO:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="ebc6287b-25d7-4544-9e70-e8aa8ee530ec" x="299" y="33" width="80" height="13" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{turno}.equals("TARDE") ? "X" : " "]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="f21dbeaf-9973-4472-ac12-f788f48df4c0" x="299" y="46" width="80" height="13" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{turno}.equals("NOCHE") ? "X" : " "]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="7e1eca64-0176-40c4-95a2-d24d0605260b" mode="Opaque" x="0" y="99" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["OBSERVACIÓN:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="deb6513a-6627-439a-957c-ca77e4d422ca" x="100" y="99" width="451" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{observacion}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="be248735-f732-42ef-8fd0-febec0949d39" mode="Opaque" x="0" y="119" width="100" height="10" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle" style="Table_CH">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["AUTORIZADO POR:"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box style="Table_CH">
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="12ac0b8f-5b7d-4e33-9e0d-bb9ec1dbafd5" x="250" y="20" width="49" height="13" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["MAÑANA"]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="a5b630c1-cc2a-4d6d-93a4-35709e09d745" x="250" y="33" width="49" height="13" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["TARDE"]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="54bd513b-3564-40d9-9ce6-0f9fd8ec2502" x="250" y="46" width="49" height="13" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["NOCHE"]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<box>
+				<pen lineWidth="1.0" lineColor="#2F428C"/>
+				<topPen lineWidth="0.75" lineColor="#000103"/>
+				<leftPen lineWidth="0.75" lineColor="#000103"/>
+				<bottomPen lineWidth="0.75" lineColor="#000103"/>
+				<rightPen lineWidth="0.75" lineColor="#000103"/>
+			</box>
+		</element>
+		<element kind="frame" uuid="5abcf5bb-3576-47db-a545-990e2caebd50" x="0" y="150" width="551" height="50">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<element kind="textField" uuid="27db3aa6-5a6b-4c19-9fed-eb2b66561d66" mode="Transparent" x="0" y="0" width="178" height="50" markup="html" fontSize="6.0" bold="true" hTextAlign="Center" vTextAlign="Bottom">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["RESPONSABLE ADMINISTRATIVO"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="104fbb4c-e9cc-4265-9670-ed6fa4b15ac8" mode="Transparent" x="358" y="0" width="193" height="50" markup="html" fontSize="6.0" bold="true" hTextAlign="Center" vTextAlign="Bottom">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["ESTUDIANTE/PADRE O TUTOR"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4cacfe03-bf5b-437b-b4f3-70ed02e940b8" mode="Transparent" x="178" y="0" width="180" height="50" markup="html" fontSize="6.0" bold="true" hTextAlign="Center" vTextAlign="Bottom">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["RESPONSABLE CENTRO DE PROYECTOS ESPECIALES"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.75" lineColor="#000103"/>
+					<leftPen lineWidth="0.75" lineColor="#000103"/>
+					<bottomPen lineWidth="0.75" lineColor="#000103"/>
+					<rightPen lineWidth="0.75" lineColor="#000103"/>
+				</box>
+			</element>
+			<box>
+				<pen lineWidth="1.0" lineColor="#2F428C"/>
+				<topPen lineWidth="0.75" lineColor="#000103"/>
+				<leftPen lineWidth="0.75" lineColor="#000103"/>
+				<bottomPen lineWidth="0.75" lineColor="#000103"/>
+				<rightPen lineWidth="0.75" lineColor="#000103"/>
+			</box>
+		</element>
+	</pageHeader>
+	<columnFooter height="22">
+		<element kind="frame" uuid="1983e706-d273-41e6-9de5-7621386e1108" x="0" y="3" width="551" height="16">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<element kind="textField" uuid="522748ff-b616-4633-8baf-94924ac9a87d" mode="Transparent" x="0" y="0" width="62" height="16" markup="html" fontSize="6.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["IMPRESO POR"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0" lineColor="#000103"/>
+					<leftPen lineWidth="0.0" lineColor="#000103"/>
+					<bottomPen lineWidth="0.0" lineColor="#000103"/>
+					<rightPen lineWidth="1.0" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="bd4c385a-ec1c-49d4-a073-98762a479a9a" mode="Transparent" x="63" y="0" width="207" height="16" markup="html" fontSize="6.0" bold="false" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$P{impreso_por}]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0" lineColor="#000103"/>
+					<leftPen lineWidth="0.0" lineColor="#000103"/>
+					<bottomPen lineWidth="0.0" lineColor="#000103"/>
+					<rightPen lineWidth="1.0" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="767e0f9d-b7b4-4d24-a5e0-93f051fc0c8f" mode="Transparent" x="270" y="0" width="62" height="16" markup="html" fontSize="6.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["FECHA"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0" lineColor="#000103"/>
+					<leftPen lineWidth="0.0" lineColor="#000103"/>
+					<bottomPen lineWidth="0.0" lineColor="#000103"/>
+					<rightPen lineWidth="1.0" lineColor="#000103"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="6d4bf1f0-168b-44c2-ad35-9d582f3b372f" mode="Transparent" x="332" y="0" width="219" height="16" markup="html" fontSize="6.0" bold="false" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$P{fecha_impresion}]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="0.75" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0" lineColor="#000103"/>
+					<leftPen lineWidth="0.0" lineColor="#000103"/>
+					<bottomPen lineWidth="0.0" lineColor="#000103"/>
+					<rightPen lineWidth="1.0" lineColor="#000103"/>
+				</box>
+			</element>
+			<box>
+				<pen lineWidth="0.75" lineColor="#2F428C"/>
+				<topPen lineColor="#000103"/>
+				<leftPen lineColor="#000103"/>
+				<bottomPen lineColor="#000103"/>
+				<rightPen lineColor="#000103"/>
+			</box>
+		</element>
+	</columnFooter>
+</jasperReport>

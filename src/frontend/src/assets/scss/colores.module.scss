@@ -1,0 +1,27 @@
+@import "@/assets/scss/variables";
+
+:export {
+  primary: $primary;
+  success: $success;
+  error: $error;
+
+  azulOscuro: $azul-oscuro;
+  azul-cobalto: $azul-cobalto;
+  grisClaro: $gris-claro;
+}
+
+$colores: (
+        primary: $primary,
+        success: $success,
+        error: $error,
+        azulOscuro: $azul-oscuro,
+        grisClaro: $gris-claro,
+        grisOscuro: $gris-oscuro,
+        azulCobalto: $azul-cobalto,
+);
+
+:export {
+  @each $color, $valor in $colores {
+    #{unquote($color)}: $valor;
+  }
+}

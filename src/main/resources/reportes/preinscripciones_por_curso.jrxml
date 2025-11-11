@@ -1,0 +1,670 @@
+<!-- Created with Jaspersoft Studio version 7.0.0.final using JasperReports Library version 7.0.0-b478feaa9aab4375eba71de77b4ca138ad2f62aa  -->
+<jasperReport name="preinscripciones_por_curso" language="java" columnCount="1" pageWidth="612" pageHeight="792" whenNoDataType="AllSectionsNoDetail" columnWidth="552" leftMargin="30" rightMargin="30" topMargin="30" bottomMargin="30" uuid="dc96e248-e4a1-4d7a-a655-5fb4ce6ed30c" floatColumnFooter="true">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="EscuelaTecnica/sistema_academico_db.jrdax"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#2F428C"/>
+			<topPen lineWidth="0.5" lineColor="#2F428C"/>
+			<leftPen lineWidth="0.5" lineColor="#2F428C"/>
+			<bottomPen lineWidth="0.5" lineColor="#2F428C"/>
+			<rightPen lineWidth="0.5" lineColor="#2F428C"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#B2B6CF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#2F428C"/>
+			<topPen lineWidth="0.5" lineColor="#2F428C"/>
+			<leftPen lineWidth="0.5" lineColor="#2F428C"/>
+			<bottomPen lineWidth="0.5" lineColor="#2F428C"/>
+			<rightPen lineWidth="0.5" lineColor="#2F428C"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#2F428C"/>
+			<topPen lineWidth="0.5" lineColor="#2F428C"/>
+			<leftPen lineWidth="0.5" lineColor="#2F428C"/>
+			<bottomPen lineWidth="0.5" lineColor="#2F428C"/>
+			<rightPen lineWidth="0.5" lineColor="#2F428C"/>
+		</box>
+	</style>
+	<dataset name="preinscripciones_por_curso" uuid="2c238dab-732d-4482-a3a8-0ea50781e9a8">
+		<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="EscuelaTecnica/sistema_academico_db.jrdax"/>
+		<parameter name="id_curso" class="java.lang.Long">
+			<defaultValueExpression><![CDATA[1L]]></defaultValueExpression>
+		</parameter>
+		<query language="SQL"><![CDATA[select
+    concat(prs.nombre,' ',prs.paterno,' ',prs.materno) as nombre_completo,
+    prs.ci,
+    prs.telefono,
+    extract(year from age(prs.fecha_nacimiento)) as edad,
+    ins.nombre,
+    na.nivel
+from preinscripcion pre
+left join persona prs on pre.id_persona = prs.id_persona
+left join nivel_academico na on pre.id_nivel_academico = na.id_nivel_academico
+left join institucion ins on prs.id_institucion = ins.id_institucion
+where pre._estado='EN_REVISION' and pre.id_curso = $P{id_curso}
+order by nombre_completo]]></query>
+		<field name="nombre_completo" class="java.lang.String">
+			<property name="com.jaspersoft.studio.field.name" value="nombre_completo"/>
+			<property name="com.jaspersoft.studio.field.label" value="nombre_completo"/>
+		</field>
+		<field name="ci" class="java.lang.String">
+			<property name="com.jaspersoft.studio.field.name" value="ci"/>
+			<property name="com.jaspersoft.studio.field.label" value="ci"/>
+			<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+		</field>
+		<field name="telefono" class="java.lang.String">
+			<property name="com.jaspersoft.studio.field.name" value="telefono"/>
+			<property name="com.jaspersoft.studio.field.label" value="telefono"/>
+			<property name="com.jaspersoft.studio.field.tree.path" value="persona"/>
+		</field>
+		<field name="edad" class="java.lang.Integer">
+			<property name="com.jaspersoft.studio.field.name" value="edad"/>
+			<property name="com.jaspersoft.studio.field.label" value="edad"/>
+		</field>
+		<field name="nombre" class="java.lang.String">
+			<property name="com.jaspersoft.studio.field.name" value="nombre"/>
+			<property name="com.jaspersoft.studio.field.label" value="nombre"/>
+			<property name="com.jaspersoft.studio.field.tree.path" value="institucion"/>
+		</field>
+		<field name="nivel" class="java.lang.String">
+			<property name="com.jaspersoft.studio.field.name" value="nivel"/>
+			<property name="com.jaspersoft.studio.field.label" value="nivel"/>
+			<property name="com.jaspersoft.studio.field.tree.path" value="nivel_academico"/>
+		</field>
+	</dataset>
+	<parameter name="impreso_por" class="java.lang.String">
+		<defaultValueExpression><![CDATA["LUIS ALBERTO MORALES VILLACA"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="fecha_impresion" class="java.lang.String">
+		<defaultValueExpression><![CDATA[DATEFORMAT(NOW(),"dd/MM/yyyy HH:mm:ss")]]></defaultValueExpression>
+	</parameter>
+	<parameter name="logo_cpeyfp" class="java.lang.String">
+		<defaultValueExpression><![CDATA["http://localhost:6969/img/logoCPEyFP.png"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="logo_uap" class="java.lang.String">
+		<defaultValueExpression><![CDATA["http://localhost:6969/img/logoUAP.png"]]></defaultValueExpression>
+	</parameter>
+	<parameter name="id_curso" class="java.lang.Long">
+		<defaultValueExpression><![CDATA[1L]]></defaultValueExpression>
+	</parameter>
+	<query language="SQL"><![CDATA[select cur.nombre_curso,
+       cur.fecha_inicio,
+       cur.fecha_fin,
+       cur.fecha_limite_preinscripcion,
+       cur.carga_horaria,
+       cat.nombre as nombre_categoria,
+       mod.nombre as nombre_modalidad,
+       uni.nombre_unidad
+from curso cur
+         left join categoria cat on cat.id_categoria = cur.id_categoria
+         left join modalidad mod on mod.id_modalidad = cur.id_modalidad
+         left join unidad uni on uni.id_unidad = cur.id_unidad
+where id_curso = $P{id_curso}]]></query>
+	<field name="nombre_curso" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_curso"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_curso"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="curso"/>
+	</field>
+	<field name="fecha_inicio" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="fecha_inicio"/>
+		<property name="com.jaspersoft.studio.field.label" value="fecha_inicio"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="curso"/>
+	</field>
+	<field name="fecha_fin" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="fecha_fin"/>
+		<property name="com.jaspersoft.studio.field.label" value="fecha_fin"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="curso"/>
+	</field>
+	<field name="fecha_limite_preinscripcion" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="fecha_limite_preinscripcion"/>
+		<property name="com.jaspersoft.studio.field.label" value="fecha_limite_preinscripcion"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="curso"/>
+	</field>
+	<field name="carga_horaria" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="carga_horaria"/>
+		<property name="com.jaspersoft.studio.field.label" value="carga_horaria"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="curso"/>
+	</field>
+	<field name="nombre_categoria" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_categoria"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_categoria"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="categoria"/>
+	</field>
+	<field name="nombre_modalidad" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_modalidad"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_modalidad"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="modalidad"/>
+	</field>
+	<field name="nombre_unidad" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="nombre_unidad"/>
+		<property name="com.jaspersoft.studio.field.label" value="nombre_unidad"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="unidad"/>
+	</field>
+	<title height="66" splitType="Stretch">
+		<element kind="frame" uuid="dab8b2d2-3cf5-485b-a747-9c225e8af624" x="0" y="1" width="550" height="60">
+			<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			<element kind="rectangle" uuid="46deae51-6f82-4c52-8696-3401d1f2ed61" x="470" y="0" width="80" height="60">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<pen lineColor="#2F428C"/>
+			</element>
+			<element kind="rectangle" uuid="c055f312-2153-4ce0-b577-80729c9d45da" x="0" y="0" width="80" height="60">
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<pen lineColor="#2F428C"/>
+			</element>
+			<element kind="staticText" uuid="26b47427-9ee8-493a-a1b8-11bf36a8f2cc" x="80" y="0" width="390" height="20" markup="none" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[UNIVERSIDAD AMAZÓNICA DE PANDO]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<bottomPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="44cd7111-1b4b-4f22-a2a2-8d052d9e21e2" x="80" y="20" width="390" height="20" markup="none" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[CENTRO DE PROYECTOS ESPECIALES Y FORMACIÓN PERMANENTE]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<bottomPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="615a4d8c-ff53-44bb-9c90-204c721488af" x="80" y="40" width="390" height="20" markup="none" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[PREINSCRIPCIONES POR CURSO]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#2F428C"/>
+					<bottomPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="image" uuid="3910c485-5154-487d-8737-aaefabbf3b94" x="470" y="0" width="80" height="50" hImageAlign="Center" vImageAlign="Middle">
+				<expression><![CDATA[$P{logo_uap}]]></expression>
+			</element>
+			<element kind="image" uuid="971a0b83-ac25-428e-91b1-18f61d6b1773" x="0" y="0" width="80" height="50" hImageAlign="Center" vImageAlign="Middle">
+				<expression><![CDATA[$P{logo_cpeyfp}]]></expression>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="6771339a-47fb-479d-8270-c57285285432" x="0" y="50" width="80" height="10" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["GESTIÓN "+DATEFORMAT(TODAY( ),"yyyy")]]></expression>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<box>
+				<pen lineColor="#2F428C"/>
+				<topPen lineWidth="1.0"/>
+				<leftPen lineWidth="1.0"/>
+				<bottomPen lineWidth="1.0"/>
+				<rightPen lineWidth="1.0"/>
+			</box>
+		</element>
+	</title>
+	<pageHeader height="89" splitType="Stretch">
+		<element kind="frame" uuid="d6efc335-322e-43e4-8970-af172497c098" x="0" y="4" width="550" height="80">
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<element kind="textField" uuid="63314511-4f8d-427f-ae61-50971de85842" mode="Transparent" x="0" y="0" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["NOMBRE DEL CURSO"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="ed791853-0805-4fc5-a2a4-ead568a3ff5c" mode="Transparent" x="0" y="20" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["UNIDAD"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="dcaf6766-650c-4204-acad-a3a446f62ca5" mode="Transparent" x="0" y="40" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["CARGA HORARIA"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="27e56cdf-167c-40ac-bd73-38ad2de7c11b" mode="Transparent" x="0" y="60" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["FECHA DE INICIO"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="d6029a61-f4ec-4af3-b262-10ea53c3c86e" x="101" y="0" width="180" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{nombre_curso}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="85765217-dd19-469e-854c-e07838d90a4f" x="101" y="20" width="180" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{nombre_unidad}]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="1d50df37-9db4-4d2a-ba03-53bc3d19da95" x="101" y="40" width="180" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{carga_horaria}+" Horas"]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="11b4bb4d-54d1-4ba1-bc12-9ba6bc5b6651" x="101" y="60" width="180" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[DATEFORMAT($F{fecha_inicio},"dd/MM/yyyy")]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="722d6c44-8337-4e77-b6d1-cce0bc915002" mode="Transparent" x="281" y="60" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["FECHA FINALIZACIÓN"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="511c93eb-4a78-4069-aea4-5c6ef0bf7cd4" mode="Transparent" x="281" y="40" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["FECHA LIMITE PREINSCRIPCIÓN"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="9c66372e-db48-46df-8f1f-1f0f9ee13e64" mode="Transparent" x="281" y="20" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["MODALIDAD"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="0bb36e89-8334-49ae-9742-8fad79ce7835" x="381" y="20" width="169" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{nombre_modalidad}]]></expression>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="dc3b2823-b357-4b9b-9978-e9dbeb443d6a" x="381" y="40" width="169" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[DATEFORMAT($F{fecha_limite_preinscripcion},"dd/MM/yyyy")]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="54897c6a-c0b7-4832-9cde-3aa4601850d7" x="381" y="60" width="169" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[DATEFORMAT($F{fecha_fin},"dd/MM/yyyy")]]></expression>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="70c9f979-8d58-4178-8535-75ac02a7d498" x="470" y="-19" width="80" height="10" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["PÁG. "+$V{PAGE_NUMBER}]]></expression>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="0.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4643a203-404d-44b3-9bdb-355fcd4016f7" x="381" y="0" width="169" height="20" fontSize="7.0" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$F{nombre_categoria}]]></expression>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="0.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="4568c085-1817-4714-b03d-9096c816f292" mode="Transparent" x="281" y="0" width="100" height="20" markup="html" fontSize="7.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["CATEGORIA"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<box>
+				<pen lineWidth="1.0" lineColor="#2F428C"/>
+			</box>
+		</element>
+	</pageHeader>
+	<detail>
+		<band height="55" splitType="Stretch">
+			<element kind="component" uuid="32cc2c79-650f-4686-b550-2a1ef559fd5c" x="0" y="4" width="550" height="46">
+				<component kind="table" whenNoDataType="AllSectionsNoDetail">
+					<datasetRun uuid="952f688e-07ea-4dde-b8c8-95a103a94a4c" subDataset="preinscripciones_por_curso">
+						<connectionExpression><![CDATA[$P{REPORT_CONNECTION}]]></connectionExpression>
+						<parameter name="id_curso">
+							<expression><![CDATA[$P{id_curso}]]></expression>
+						</parameter>
+					</datasetRun>
+					<column kind="single" uuid="d1a33b3d-ad97-4c6b-a1bf-819450c203ac" width="20">
+						<columnHeader height="20" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="73dbfff2-d925-498f-b4d9-a14ec202fe44" x="0" y="0" width="20" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4"/>
+								<text><![CDATA[#]]></text>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+							</element>
+						</columnHeader>
+						<detailCell height="20" style="Table_TD">
+							<element kind="textField" uuid="49a781b3-bb91-4f35-bc72-cf9461a63810" x="0" y="0" width="20" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4" rightIndent="4"/>
+								<expression><![CDATA[$V{REPORT_COUNT}]]></expression>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+								<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+					</column>
+					<column kind="single" uuid="04a3f641-7406-4186-a49a-f45a689a496b" width="149">
+						<columnHeader height="20" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="2288fef1-752e-4efb-8c72-9a4f5e682b6f" x="0" y="0" width="149" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4"/>
+								<text><![CDATA[NOMBRE COMPLETO]]></text>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</columnHeader>
+						<detailCell height="20" style="Table_TD">
+							<element kind="textField" uuid="91040de9-878c-45cf-b759-4e0b8394251b" x="0" y="0" width="149" height="20" fontSize="7.0" vTextAlign="Middle">
+								<paragraph leftIndent="4" rightIndent="4"/>
+								<expression><![CDATA[$F{nombre_completo}]]></expression>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+								<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+					</column>
+					<column kind="single" uuid="7ed47ac7-1b7f-432a-a628-d5ef170b2485" width="51">
+						<columnHeader height="20" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="4ab7e1e4-1dee-4a90-8f61-0d6d46ede405" x="0" y="0" width="51" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4"/>
+								<text><![CDATA[CI]]></text>
+								<property name="com.jaspersoft.studio.unit.height" value="pixel"/>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</columnHeader>
+						<detailCell height="20" style="Table_TD">
+							<element kind="textField" uuid="66b0a617-006e-4e07-a835-3f34f6a83a8b" x="0" y="0" width="51" height="20" fontSize="7.0" vTextAlign="Middle">
+								<paragraph leftIndent="4" rightIndent="4"/>
+								<expression><![CDATA[$F{ci}]]></expression>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+								<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+					</column>
+					<column kind="single" uuid="69909e51-35d3-4032-ab63-21c506b375d7" width="49">
+						<columnHeader height="20" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="a0a392df-cc40-4af7-8f9b-f4cc028f3785" x="0" y="0" width="49" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4"/>
+								<text><![CDATA[TELEFONO]]></text>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</columnHeader>
+						<detailCell height="20" style="Table_TD">
+							<element kind="textField" uuid="1205a0a2-7762-4d38-954e-defcb39f67a6" x="0" y="0" width="49" height="20" fontSize="7.0" vTextAlign="Middle">
+								<paragraph leftIndent="4" rightIndent="4"/>
+								<expression><![CDATA[$F{telefono}]]></expression>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+								<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+					</column>
+					<column kind="single" uuid="7d8fc969-635f-4c2e-8e0c-104de370d432" width="31">
+						<columnHeader height="20" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="bcf196b2-aa7a-481a-bfe5-39ba6f0573bc" x="0" y="0" width="31" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4"/>
+								<text><![CDATA[EDAD]]></text>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</columnHeader>
+						<detailCell height="20" style="Table_TD">
+							<element kind="textField" uuid="7e274c7b-6c68-4ad2-a4ba-ecc9e1d91c0b" x="0" y="0" width="31" height="20" markup="none" fontSize="7.0" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4" rightIndent="4"/>
+								<expression><![CDATA[$F{edad}]]></expression>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+								<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+					</column>
+					<column kind="single" uuid="b104e880-a19f-42e7-af9b-28f6fd6f1b8c" width="159">
+						<columnHeader height="20" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="80ee1085-599f-4249-a9ec-cc0c87de0d7f" x="0" y="0" width="159" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4"/>
+								<text><![CDATA[INSTITUCIÓN]]></text>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</columnHeader>
+						<detailCell height="20" style="Table_TD">
+							<element kind="textField" uuid="b687ac63-cbea-4d42-8de7-3c095e0f4f95" x="0" y="0" width="159" height="20" fontSize="7.0" vTextAlign="Middle">
+								<paragraph leftIndent="4" rightIndent="4"/>
+								<expression><![CDATA[$F{nombre}]]></expression>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+								<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+							</element>
+							<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column6"/>
+					</column>
+					<column kind="single" uuid="2f3dfb1e-731c-4ce7-b071-dfc3e057abd5" width="91">
+						<columnHeader height="20" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="c157cd90-5f15-427c-a323-fd578461781f" x="0" y="0" width="91" height="20" fontSize="7.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+								<paragraph leftIndent="4"/>
+								<text><![CDATA[NIVEL ACADEMICO]]></text>
+							</element>
+							<property name="com.jaspersoft.studio.unit.height" value="px"/>
+						</columnHeader>
+						<detailCell height="20" style="Table_TD">
+							<element kind="textField" uuid="867b8e6e-e594-4d1f-a413-860df6deca6e" x="0" y="0" width="91" height="20" fontSize="7.0" vTextAlign="Middle">
+								<paragraph leftIndent="4" rightIndent="4"/>
+								<expression><![CDATA[$F{nivel}]]></expression>
+								<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+								<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column7"/>
+					</column>
+				</component>
+				<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+				<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+				<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+				<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+		</band>
+	</detail>
+	<columnFooter height="22">
+		<element kind="frame" uuid="1983e706-d273-41e6-9de5-7621386e1108" x="0" y="3" width="552" height="16">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<element kind="textField" uuid="522748ff-b616-4633-8baf-94924ac9a87d" mode="Transparent" x="0" y="0" width="62" height="16" markup="html" fontSize="6.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["IMPRESO POR"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="0.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="bd4c385a-ec1c-49d4-a073-98762a479a9a" mode="Transparent" x="63" y="0" width="138" height="16" markup="html" fontSize="6.0" bold="false" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$P{impreso_por}]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="0.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="767e0f9d-b7b4-4d24-a5e0-93f051fc0c8f" mode="Transparent" x="201" y="0" width="39" height="16" markup="html" fontSize="6.0" bold="true" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA["FECHA"]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="0.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="6d4bf1f0-168b-44c2-ad35-9d582f3b372f" mode="Transparent" x="240" y="0" width="138" height="16" markup="html" fontSize="6.0" bold="false" vTextAlign="Middle">
+				<paragraph leftIndent="4" rightIndent="4"/>
+				<expression><![CDATA[$P{fecha_impresion}]]></expression>
+				<property name="com.jaspersoft.studio.unit.leftIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.rightIndent" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineWidth="1.0" lineColor="#2F428C"/>
+					<topPen lineWidth="0.0"/>
+					<leftPen lineWidth="0.0"/>
+					<bottomPen lineWidth="0.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<box>
+				<pen lineWidth="1.0" lineColor="#2F428C"/>
+			</box>
+		</element>
+	</columnFooter>
+</jasperReport>

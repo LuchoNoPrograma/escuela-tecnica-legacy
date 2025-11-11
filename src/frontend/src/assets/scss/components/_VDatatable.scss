@@ -1,0 +1,81 @@
+@import '@/assets/scss/_variables.scss';
+
+.v-table {
+  table {
+    border-collapse: separate !important;
+  }
+
+  thead tr th {
+    border: 1px solid $border-color !important;
+    background-color: $gris;
+
+    // Aplica el borde izquierdo superior e inferior al primer th
+    &:first-child {
+      border-top-left-radius: 5px;
+      border-bottom-left-radius: 5px;
+    }
+
+    // Aplica el borde derecho superior e inferior al último th
+    &:last-child {
+      border-top-right-radius: 5px;
+      border-bottom-right-radius: 5px;
+    }
+  }
+
+  tbody tr {
+    td{
+      padding: 0.75em 0.5em !important;
+    }
+    td:hover{
+      background-color: $gris-medio !important;
+    }
+    // Aplica el borde superior a todos los td excepto los de la primera fila
+    &:not(:first-child) td {
+      position: relative;
+      &::before {
+        content: "";
+        position: absolute;
+        top: -1px; // Ajusta la posición según el grosor del borde
+        left: 7.5%;
+        width: 85%;
+        border-top: 1px solid $border-color;
+      }
+    }
+  }
+}
+
+tbody tr:nth-of-type(even) td {
+  background-color: $gris;
+}
+
+//ESTILOS DE DATATABLE
+.v-data-table {
+  /*======== ENCABEZADO ==========*/
+  .v-table__wrapper > table > thead > tr {
+    //ICONO POR DEFECTO
+    .v-data-table__th {
+      .v-data-table-header__sort-icon {
+        opacity: 0.25 !important;
+      }
+
+      .v-data-table-header__sort-icon:hover {
+        opacity: 1;
+      }
+    }
+
+    //ICONO CUANDO LA COLUMNA ESTA ORDENADA
+    .v-data-table__th--sorted {
+      .v-data-table-header__sort-icon {
+        color: $primary !important;
+        opacity: 1 !important;
+        text-shadow: 0 0 4px rgba($primary, 0.3), 0 0 8px rgba($primary, 0.3), 0 0 8px rgba($primary, 0.3);
+      }
+    }
+  }
+
+
+  /*======== CUERPO ============*/
+  .v-table__wraper > table >tbody tr:nth-of-type(odd) {
+    background-color: #f4f4f6 !important;
+  }
+}
